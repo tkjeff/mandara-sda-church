@@ -76,7 +76,7 @@ main .text-\[\#168653\]{color:#087443!important}
 main .bg-white{box-shadow:0 14px 36px rgba(21,128,61,.14)}
 footer{background:#071A33!important}
 
-/* BLUFF BEAUTY */
+/* MANDARA BEAUTY */
 html{scroll-behavior:smooth}body{background:#fff;color:#071A33;-webkit-font-smoothing:antialiased}
 ::selection{background:#087443;color:#fff}
 ::-webkit-scrollbar{width:11px}::-webkit-scrollbar-track{background:#F3F8F4}::-webkit-scrollbar-thumb{background:linear-gradient(#168653,#071A33);border-radius:99px}
@@ -87,7 +87,7 @@ main article{transition:transform .45s,box-shadow .45s}
 main article:hover{transform:translateY(-8px);box-shadow:0 28px 60px -22px rgba(42,8,18,.35)}
 main article:hover img{transform:scale(1.06)}
 
-/* BLUFF PREMIUM GREEN */
+/* MANDARA PREMIUM NAVY */
 :root{--forest:#071A33;--emerald:#087443;--sage:#E8F0E9;--mint:#F3F8F4;--charcoal:#26332B}
 html{scroll-behavior:smooth}body{background:#fff;color:var(--charcoal);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 ::selection{background:#087443;color:#fff}
@@ -105,7 +105,7 @@ footer a{opacity:.88}footer a:hover{opacity:1;transform:translateX(3px)}
 input,textarea,select{outline:none}input:focus,textarea:focus,select:focus{border-color:#087443!important;box-shadow:0 0 0 4px #E8F0E9}
 @media(max-width:640px){h1{line-height:1.02!important}}
 
-/* BLUFF-PERFECT full bleed */
+/* MANDARA-PERFECT full bleed */
 main section:first-child{margin:0!important;border-radius:0!important;box-shadow:none!important;width:100%!important;max-width:none!important}
 main section:first-child img{border-radius:0!important}
 /* ADMIN-MOBILE-FIT */
@@ -144,7 +144,7 @@ section[class*="bg-white"],section[class*="bg-[#f"],article[class*="bg-white"]{b
 section [class*="bg-white"],article [class*="bg-white"]{background-color:rgba(255,255,255,.78)!important;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
 footer{background:rgba(5,18,38,.78)!important;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
 
-/* leaf background every page */
+/* Andromeda background every page */
 body::before{content:"";position:fixed;inset:0;z-index:-2;background:url("/hero.jpg") center/cover no-repeat;animation:heroMove 12s ease-in-out infinite alternate;will-change:transform}
 body::after{content:"";position:fixed;inset:0;z-index:-1;background:rgba(3,10,24,.38)}
 section:not([class*="text-white"]){background-color:rgba(255,255,255,.58)!important}

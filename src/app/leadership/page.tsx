@@ -8,7 +8,7 @@ L("","Church Elders","Prayer, visitation, Sabbath worship, spiritual nurture.","
 L("","Church Board","Planning, decisions, finance oversight, mission coordination.","/church.jpg","top"),
 L("","Church Clerk","Membership, records, announcements, board minutes.","/choir.jpg","officer"),
 L("","Treasurer","Tithe, offerings, budget, financial reporting.","/hero.jpg","officer"),
-L("","Head Deacon","Church property, ushering, welfare, ordinances support.","/hero4.jpg","officer"),
+L("","Head Deacon","Church property, ushering, welfare, ordinances support.","/event-pathfinder.jpg","officer"),
 L("","Head Deaconess","Communion preparation, hospitality, member care.","/bible-study.jpg","officer"),
 L("","Sabbath School Superintendent","Classes, lesson study, mission offering.","/praying.jpg","department"),
 L("","Personal Ministries","Evangelism, Bible studies, outreach.","/impact-zim.jpg","department"),
