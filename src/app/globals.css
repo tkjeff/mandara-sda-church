@@ -1,6 +1,7 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500&family=Manrope:wght@400;600;700;800&display=swap");
 @import "tailwindcss";
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:white;color:#071A33;font-family:Arial,Helvetica,sans-serif;overflow-x:hidden}
-h1,h2,.serif{font-family:Georgia,"Times New Roman",serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:white;color:#071A33;font-family:Manrope,Arial,sans-serif;overflow-x:hidden}
+h1,h2,.serif{font-family:Fraunces,Georgia,serif}
 input,textarea,select{background:white!important;color:black!important}
 .glass{background:white;border:1px solid #dbeafe;box-shadow:0 18px 45px rgba(11,79,124,.08)}
 @keyframes slowzoom{from{transform:scale(1)}to{transform:scale(1.08)}}
@@ -43,9 +44,9 @@ main .bg-white p,main .bg-white\/92 p,main .bg-\[\#EEF3FA\] p{color:#071A33}
 main .bg-white h1,main .bg-white h2,main .bg-white h3,main .bg-white\/92 h2,main .bg-white\/92 h3{color:#071A33!important}
 /* Text directly on dark background: light, high contrast */
 main .text-[#1E2A3A]/70{color:#BFDBFE!important}
-main .text-\[\#2A6CB6\]{color:#4ade80!important;font-weight:800}
+main .text-\[\#2A6CB6\]{color:#E3C37A!important;font-weight:800}
 main .text-\[\#071A33\]{color:#ffffff!important}
-main .text-\[\#1D4E89\]{color:#86efac!important}
+main .text-\[\#1D4E89\]{color:#BFDBFE!important}
 main h1,main h2{color:#ffffff}
 main .bg-white h1,main .bg-white h2{color:#071A33!important}
 /* Login inputs: same light background, dark text, clear focus */
@@ -80,7 +81,7 @@ footer{background:#071A33!important}
 html{scroll-behavior:smooth}body{background:#fff;color:#071A33;-webkit-font-smoothing:antialiased}
 ::selection{background:#1D4E89;color:#fff}
 ::-webkit-scrollbar{width:11px}::-webkit-scrollbar-track{background:#EEF3FA}::-webkit-scrollbar-thumb{background:linear-gradient(#2A6CB6,#071A33);border-radius:99px}
-h1,h2{letter-spacing:-.02em}.serif{font-family:Georgia,'Times New Roman',serif}
+h1,h2{letter-spacing:-.02em}.serif{font-family:Fraunces,Georgia,serif}
 main img{transition:transform .8s cubic-bezier(.2,.8,.2,1)}
 main a{transition:all .35s cubic-bezier(.2,.8,.2,1)}
 main article{transition:transform .45s,box-shadow .45s}
@@ -93,7 +94,7 @@ html{scroll-behavior:smooth}body{background:#fff;color:var(--charcoal);-webkit-f
 ::selection{background:#1D4E89;color:#fff}
 ::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:#EEF3FA}::-webkit-scrollbar-thumb{background:#071A33;border-radius:99px}
 h1,h2,h3{color:#071A33;letter-spacing:-.025em}
-.serif{font-family:Georgia,'Times New Roman',serif}
+.serif{font-family:Fraunces,Georgia,serif}
 main section{scroll-margin-top:110px}
 main img{transition:transform .9s cubic-bezier(.2,.8,.2,1),filter .6s}
 main a,main button{transition:all .35s cubic-bezier(.2,.8,.2,1)}
@@ -152,3 +153,16 @@ section[class*="text-white"]{background-color:rgba(5,18,38,.45)!important}
 main{background:transparent!important}
 @keyframes heroMove{from{transform:scale(1.02) translate(0,0)}to{transform:scale(1.14) translate(-1.5%,1.5%)}}
 .hero-move,.motion-img{animation:heroMove 12s ease-in-out infinite alternate!important}
+
+/* ===== MANDARA EDITORIAL: different from Bluff ===== */
+body{font-family:Manrope,Arial,sans-serif!important;letter-spacing:.01em}
+h1,h2,h3,.serif{font-family:Fraunces,Georgia,serif!important;font-weight:600!important;letter-spacing:-.015em!important}
+h1{line-height:1.02!important} h2{line-height:1.08!important}
+header{background:rgba(4,12,28,.9)!important;backdrop-filter:blur(14px);border-bottom:1px solid rgba(216,180,90,.45)}
+header nav a,header nav button{border-radius:2px!important;text-transform:uppercase;letter-spacing:.18em!important;font-weight:800!important}
+main a.rounded-full,main button.rounded-full,footer a.rounded-full{border-radius:2px!important;text-transform:uppercase;letter-spacing:.14em;font-size:.82em}
+main .bg-white,main .bg-white\/92,main .bg-white\/88,main .bg-white\/95{border-radius:4px!important;border-top:3px solid #D8B45A!important;box-shadow:0 24px 50px rgba(0,0,0,.35)!important}
+main section:first-child{border-radius:4px!important}
+.text-emerald-200{color:#E3C37A!important}
+p{line-height:1.85}
+::selection{background:#D8B45A;color:#071A33}
