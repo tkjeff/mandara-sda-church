@@ -28,8 +28,8 @@ export default async function Events(){let v:any={};try{await init();const rows=
 <p className="mt-4 text-lg leading-loose text-slate-600">Preparation includes studying Daniel and Revelation, reading The Desire of Ages, sharing the 2027 Missionary Book, digital missionary training for youth, and small groups in every community.</p></div>
 <img src="/impact-zim.jpg" alt="Impact Zimbabwe 2027" className="h-[480px] w-full rounded-t-[10rem] rounded-b-3xl object-cover shadow-xl motion-img"/></div>
 
-<div className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">{P("timeline",[["5 Sept 2026","Global Launch","Churches announce OneVoice27 on every media platform."],["23 July - 31 Aug 2027","40 Days of Prayer","The world church unites in prayer and consecration."],["September 2027","Global Outreach","Every nation, tribe, tongue and people hears the gospel."],["25 Sept 2027","Global Harvest","A united harvest Sabbath of baptisms worldwide."]]).map((t:any)=><article key={t[1]} className="rounded-3xl bg-[#087443] p-7 text-white shadow-sm"><p className="font-extrabold text-emerald-300">{t[0]}</p><h3 className="mt-2 text-2xl">{t[1]}</h3><p className="mt-3 leading-relaxed text-emerald-100">{t[2]}</p></article>)}</div>
-<div className="mt-8 flex flex-wrap gap-4"><a href="https://onevoice27.org" target="_blank" className="rounded-full bg-[#087443] px-8 py-4 font-black text-white">Visit OneVoice27.org</a><a href="/contact" className="rounded-full border-2 border-[#087443] px-8 py-4 font-black text-[#087443]">Join Mandara Mission Team</a><a href="/prayer" className="rounded-full border-2 border-[#087443] px-8 py-4 font-black text-[#087443]">Join 40 Days of Prayer</a></div>
+<div className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">{P("timeline",[["5 Sept 2026","Global Launch","Churches announce OneVoice27 on every media platform."],["23 July - 31 Aug 2027","40 Days of Prayer","The world church unites in prayer and consecration."],["September 2027","Global Outreach","Every nation, tribe, tongue and people hears the gospel."],["25 Sept 2027","Global Harvest","A united harvest Sabbath of baptisms worldwide."]]).map((t:any)=><article key={t[1]} className="rounded-3xl bg-[#1D4E89] p-7 text-white shadow-sm"><p className="font-extrabold text-emerald-300">{t[0]}</p><h3 className="mt-2 text-2xl">{t[1]}</h3><p className="mt-3 leading-relaxed text-emerald-100">{t[2]}</p></article>)}</div>
+<div className="mt-8 flex flex-wrap gap-4"><a href="https://onevoice27.org" target="_blank" className="rounded-full bg-[#1D4E89] px-8 py-4 font-black text-white">Visit OneVoice27.org</a><a href="/contact" className="rounded-full border-2 border-[#1D4E89] px-8 py-4 font-black text-[#1D4E89]">Join Mandara Mission Team</a><a href="/prayer" className="rounded-full border-2 border-[#1D4E89] px-8 py-4 font-black text-[#1D4E89]">Join 40 Days of Prayer</a></div>
 </section>
 
 <section className="bg-[#ffffff]/85 py-16 backdrop-blur-sm"><div className="mx-auto max-w-[1300px] px-6">
@@ -37,11 +37,11 @@ export default async function Events(){let v:any={};try{await init();const rows=
 <p className="mt-3 text-lg text-slate-600">Typical Mandara and conference events. Final dates and venues are confirmed by Mandara and your local conference.</p>
 <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">{events.map((e:any)=><article key={e[0]} className="overflow-hidden rounded-3xl bg-white/92 shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
 <img src={e[2]} alt={e[0]} className="h-52 w-full rounded-t-[4rem] object-cover motion-img"/><div className="p-7">
-<p className="font-extrabold tracking-widest text-[#d8b45a]">{e[1].toUpperCase()}</p><h3 className="mt-2 text-2xl text-[#087443]">{e[0]}</h3>
+<p className="font-extrabold tracking-widest text-[#d8b45a]">{e[1].toUpperCase()}</p><h3 className="mt-2 text-2xl text-[#1D4E89]">{e[0]}</h3>
 <p className="mt-2 font-bold text-slate-500">{e[3]}</p><p className="mt-3 leading-relaxed text-slate-600">{e[4]}</p></div></article>)}</div></div></section>
 
-<section className="mx-auto max-w-[1300px] px-6 py-20"><div className="rounded-3xl bg-[#087443] p-10 text-center text-white">
+<section className="mx-auto max-w-[1300px] px-6 py-20"><div className="rounded-3xl bg-[#1D4E89] p-10 text-center text-white">
 <h2 className="text-4xl">Are You In?</h2><p className="mx-auto mt-4 max-w-2xl text-lg text-emerald-100">Heaven is in. God is in. Join Mandara in prayer, Bible study and mission as we prepare for OneVoice27 and Impact Zimbabwe 2027.</p>
-<div className="mt-8 flex flex-wrap justify-center gap-4"><a href="/contact" className="rounded-full bg-white px-8 py-4 font-black text-[#087443]">Register Your Interest</a><a href="/departments" className="rounded-full border-2 border-white px-8 py-4 font-black">Find Your Ministry</a></div></div></section>
+<div className="mt-8 flex flex-wrap justify-center gap-4"><a href="/contact" className="rounded-full bg-white px-8 py-4 font-black text-[#1D4E89]">Register Your Interest</a><a href="/departments" className="rounded-full border-2 border-white px-8 py-4 font-black">Find Your Ministry</a></div></div></section>
 </main>}
 

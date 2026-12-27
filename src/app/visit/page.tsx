@@ -14,11 +14,11 @@ return <main className="bg-white text-[#071A33]">
 <section className="mx-auto grid max-w-[1500px] gap-10 px-6 pb-16 lg:grid-cols-2">
 <div><p className="font-extrabold tracking-widest text-[#d8b45a]">WHAT TO EXPECT</p><h2 className="mt-3 text-5xl font-normal text-[#071A33]">No Pressure. Just Welcome.</h2>
 <div className="mt-8 grid gap-4">{(v.expectations?String(v.expectations).split("\n").map((l:string)=>l.split("|").map((x:string)=>x.trim())).filter((x:any)=>x[0]):[["Arrive and park","Ushers greet you and help you find a seat."],["Children are loved","Childrens Sabbath School, childrens story, Pathfinders and Adventurers."],["Dress comfortably","Sabbath best or smart casual. Come respectful and comfortable."],["Bible based worship","Hymns, prayer and preaching centred on Jesus."],["After service","Meet elders, ask questions, request prayer or Bible study."]]).map((x:any,i:number)=>
-<div key={x[0]} className="flex gap-4 rounded-3xl border border-emerald-100 p-6"><span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#087443] font-black text-white">{i+1}</span><div><b className="text-xl text-[#071A33]">{x[0]}</b><p className="mt-1 text-slate-600">{x[1]}</p></div></div>)}</div></div>
+<div key={x[0]} className="flex gap-4 rounded-3xl border border-emerald-100 p-6"><span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#1D4E89] font-black text-white">{i+1}</span><div><b className="text-xl text-[#071A33]">{x[0]}</b><p className="mt-1 text-slate-600">{x[1]}</p></div></div>)}</div></div>
 <div className="overflow-hidden rounded-3xl border border-emerald-100">
 <iframe title="Map" src={"https://www.google.com/maps?q="+encodeURIComponent(v.mapQuery)+"&output=embed"} className="h-[420px] w-full" loading="lazy"/>
 <div className="p-8"><h3 className="text-3xl font-black text-[#071A33]">Find Us</h3><p className="mt-3 text-slate-600">{v.address}</p>
-<div className="mt-6 flex flex-wrap gap-3"><a target="_blank" href={"https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(v.mapQuery)} className="rounded-full bg-[#087443] px-7 py-3.5 font-black text-white">Get Directions</a>
+<div className="mt-6 flex flex-wrap gap-3"><a target="_blank" href={"https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(v.mapQuery)} className="rounded-full bg-[#1D4E89] px-7 py-3.5 font-black text-white">Get Directions</a>
 <a href="/leadership" className="rounded-full bg-white px-7 py-3.5 font-black text-[#071A33]">Meet Leadership</a>
 <a href="/prayer" className="rounded-full bg-white px-7 py-3.5 font-black text-[#071A33]">Request Prayer</a></div></div></div></section></main>}
 

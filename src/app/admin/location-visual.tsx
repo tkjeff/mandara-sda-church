@@ -186,7 +186,7 @@ export default function LocationVisual({loc,setLoc,draftButtons}:any){
     <option value="left">Left</option><option value="center">Center</option><option value="right">Right</option></select></>}
    <label className="text-sm font-bold">Roundness <input type="range" min="0" max="160" value={Number(getVal("radius",sel)??24)} onChange={e=>setProp("radius",sel,Number(e.target.value))}/></label>
    {isSmall&&<button onClick={()=>setProp("offset",sel,{x:0,y:0})} className="rounded-full bg-white px-4 py-2 font-black">Reset Position</button>}
-   <button onClick={()=>setProp("hidden",sel,hid?"no":"yes")} className={"rounded-full px-4 py-2 font-black text-white "+(hid?"bg-[#087443]":"bg-red-600")}>{hid?"Show":"Remove"}</button>
+   <button onClick={()=>setProp("hidden",sel,hid?"no":"yes")} className={"rounded-full px-4 py-2 font-black text-white "+(hid?"bg-[#1D4E89]":"bg-red-600")}>{hid?"Show":"Remove"}</button>
   </div>}
   <iframe key={page+reload+device} ref={frame} src={PAGES[page][1]} onLoad={setup} title="Visual location editor" style={device==="mobile"?{width:390,maxWidth:"100%",marginLeft:"auto",marginRight:"auto",display:"block"}:undefined} className="mt-4 h-[780px] w-full rounded-2xl border-4 border-emerald-100 bg-white"/>
   <div className="mt-4">{draftButtons("location",loc)}</div>

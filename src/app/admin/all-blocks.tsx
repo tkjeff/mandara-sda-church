@@ -41,7 +41,7 @@ export default function AllBlocks(){
    <p className="mt-2 text-xs font-bold text-slate-500">Note: a picture reused on another page changes everywhere it appears.</p></div>)}
   <div className="sticky bottom-4 mt-8 flex gap-2 rounded-full bg-white/90 p-2 shadow-2xl backdrop-blur">
    <button onClick={()=>save("draft")} className="rounded-full bg-slate-800 px-6 py-3 font-black text-white">Save Draft</button>
-   <button onClick={()=>save("publish")} className="rounded-full bg-[#087443] px-6 py-3 font-black text-white">Publish Live</button></div>
+   <button onClick={()=>save("publish")} className="rounded-full bg-[#1D4E89] px-6 py-3 font-black text-white">Publish Live</button></div>
  </div>;
 }
 

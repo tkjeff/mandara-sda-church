@@ -12,4 +12,4 @@ return <>{h.announcementTitle&&<section className="bg-white px-6 py-10 text-cent
 <div><p className="font-extrabold tracking-[.3em] text-[#d8b45a]">MISSION</p>
 <h2 className="mt-3 text-5xl font-normal text-[#071A33]">{h.oneVoiceTitle}</h2>
 <p className="mt-5 text-lg leading-loose text-slate-600">{h.oneVoiceText}</p>
-<a href="/events" className="mt-7 inline-block rounded-full bg-[#087443] px-8 py-4 font-black text-white">See Events</a></div></section>}</>}
+<a href="/events" className="mt-7 inline-block rounded-full bg-[#1D4E89] px-8 py-4 font-black text-white">See Events</a></div></section>}</>}

@@ -31,11 +31,11 @@ export default function News(){return <main className="relative text-[#071A33]">
 
 <div className="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">{news.slice(1).map((n:any)=><article key={n[0]} className="overflow-hidden rounded-3xl bg-white/92 shadow-sm backdrop-blur transition hover:-translate-y-1 hover:shadow-lg">
 <img src={n[3]} alt={n[0]} className="h-52 w-full rounded-t-[4rem] object-cover motion-img"/><div className="p-7">
-<p className="font-extrabold tracking-widest text-[#d8b45a]">{n[1].toUpperCase()}</p><h3 className="mt-2 text-2xl leading-snug text-[#087443]">{n[0]}</h3>
+<p className="font-extrabold tracking-widest text-[#d8b45a]">{n[1].toUpperCase()}</p><h3 className="mt-2 text-2xl leading-snug text-[#1D4E89]">{n[0]}</h3>
 <p className="mt-2 font-bold text-slate-500">{n[2]}</p><p className="mt-3 leading-relaxed text-slate-600">{n[4]}</p></div></article>)}</div>
 
-<div className="mt-16 rounded-3xl bg-[#087443] p-10 text-center text-white"><h2 className="text-4xl">Follow Adventist News</h2>
+<div className="mt-16 rounded-3xl bg-[#1D4E89] p-10 text-center text-white"><h2 className="text-4xl">Follow Adventist News</h2>
 <p className="mx-auto mt-4 max-w-2xl text-lg text-emerald-100">For official stories from Zimbabwe, the SID and the world church, visit Adventist News Network and SID News. Mandara Communication will publish local stories here through the Admin Dashboard.</p>
-<div className="mt-8 flex flex-wrap justify-center gap-4"><a href="https://adventist.news" target="_blank" className="rounded-full bg-white px-8 py-4 font-black text-[#087443]">Adventist News</a><a href="https://news.sid.adventist.africa" target="_blank" className="rounded-full border-2 border-white px-8 py-4 font-black">SID News</a><a href="/events" className="rounded-full border-2 border-white px-8 py-4 font-black">Mandara Events</a></div></div>
+<div className="mt-8 flex flex-wrap justify-center gap-4"><a href="https://adventist.news" target="_blank" className="rounded-full bg-white px-8 py-4 font-black text-[#1D4E89]">Adventist News</a><a href="https://news.sid.adventist.africa" target="_blank" className="rounded-full border-2 border-white px-8 py-4 font-black">SID News</a><a href="/events" className="rounded-full border-2 border-white px-8 py-4 font-black">Mandara Events</a></div></div>
 </section></main>}
 

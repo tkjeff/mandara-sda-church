@@ -24,15 +24,15 @@ export default function Beliefs(){return <main className="relative text-[#071A33
 {groups.map((g,gi)=><section key={g[0]} className={gi%2?"bg-[#ffffff]/85 py-16 backdrop-blur-sm":"py-16"}><div className="mx-auto max-w-[1300px] px-6">
 <p className="font-extrabold tracking-widest text-[#d8b45a]">CATEGORY {gi+1} OF 6</p><h2 className="mt-2 text-5xl font-normal">{g[0]}</h2>
 <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">{g[1].map((b:any,i:number)=><article key={b[0]} className="rounded-3xl bg-white/92 p-8 shadow-sm backdrop-blur transition hover:-translate-y-1 hover:shadow-lg">
-<span className="flex h-11 w-11 items-center justify-center rounded-full bg-[#087443] font-black text-white">{groups.slice(0,gi).reduce((n,x)=>n+x[1].length,0)+i+1}</span>
-<h3 className="mt-5 text-2xl text-[#087443]">{b[0]}</h3><p className="mt-3 leading-relaxed text-slate-600">{b[1]}</p><p className="mt-4 font-extrabold text-[#d8b45a]">{b[2]}</p></article>)}</div></div></section>)}
+<span className="flex h-11 w-11 items-center justify-center rounded-full bg-[#1D4E89] font-black text-white">{groups.slice(0,gi).reduce((n,x)=>n+x[1].length,0)+i+1}</span>
+<h3 className="mt-5 text-2xl text-[#1D4E89]">{b[0]}</h3><p className="mt-3 leading-relaxed text-slate-600">{b[1]}</p><p className="mt-4 font-extrabold text-[#d8b45a]">{b[2]}</p></article>)}</div></div></section>)}
 
 <section className="mx-auto max-w-[1300px] px-6 py-20"><div className="text-center"><p className="font-extrabold tracking-widest text-[#d8b45a]">DISTINCTIVE TRUTHS</p><h2 className="mt-3 text-5xl font-normal">Beliefs That Shape Adventist Life</h2></div>
 {deep.map((d,i)=><div key={d[0]} className={`mt-14 grid items-center gap-10 lg:grid-cols-2 ${i%2?"lg:[direction:rtl]":""}`}>
 <img src={d[1]} alt={d[0]} className="h-[420px] w-full rounded-t-[10rem] rounded-b-3xl object-cover shadow-xl motion-img"/>
-<div className="[direction:ltr] rounded-3xl bg-white/88 p-9 backdrop-blur"><h3 className="text-4xl font-normal text-[#087443]">{d[0]}</h3><p className="mt-5 text-lg leading-loose text-slate-600">{d[2]}</p></div></div>)}
-<div className="mt-16 rounded-3xl bg-[#087443] p-10 text-center text-white"><h2 className="text-4xl">Study the Bible With Us</h2>
+<div className="[direction:ltr] rounded-3xl bg-white/88 p-9 backdrop-blur"><h3 className="text-4xl font-normal text-[#1D4E89]">{d[0]}</h3><p className="mt-5 text-lg leading-loose text-slate-600">{d[2]}</p></div></div>)}
+<div className="mt-16 rounded-3xl bg-[#1D4E89] p-10 text-center text-white"><h2 className="text-4xl">Study the Bible With Us</h2>
 <p className="mx-auto mt-4 max-w-2xl text-lg text-emerald-100">Questions about Sabbath, prophecy, baptism or the second coming? Request free Bible studies or ask Adventist Assistant below.</p>
-<div className="mt-8 flex flex-wrap justify-center gap-4"><a href="/contact" className="rounded-full bg-white px-8 py-4 font-black text-[#087443]">Request Bible Study</a><a href="/prayer" className="rounded-full border-2 border-white px-8 py-4 font-black">Request Prayer</a><a href="/churches" className="rounded-full border-2 border-white px-8 py-4 font-black">About Mandara</a></div></div>
+<div className="mt-8 flex flex-wrap justify-center gap-4"><a href="/contact" className="rounded-full bg-white px-8 py-4 font-black text-[#1D4E89]">Request Bible Study</a><a href="/prayer" className="rounded-full border-2 border-white px-8 py-4 font-black">Request Prayer</a><a href="/churches" className="rounded-full border-2 border-white px-8 py-4 font-black">About Mandara</a></div></div>
 </section></main>}
 

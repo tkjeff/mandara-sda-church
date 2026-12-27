@@ -14,6 +14,6 @@ return <section id="cms-live" className="mx-auto max-w-[1500px] px-6 py-14">
 <div className="p-6"><h3 className="text-2xl font-black text-[#071A33]">{x.title||x.name}</h3>
 <p className="mt-2 font-bold text-[#d8b45a]">{[x.date,x.location,x.preacher,x.leader,x.meeting,x.scripture].filter(Boolean).join(" | ")}</p>
 <p className="mt-3 leading-relaxed text-slate-600">{x.description||x.excerpt||x.body||""}</p>
-{x.link&&<a href={x.link} target="_blank" className="mt-4 inline-block rounded-full bg-[#087443] px-6 py-3 font-black text-white">Watch / Listen</a>}
+{x.link&&<a href={x.link} target="_blank" className="mt-4 inline-block rounded-full bg-[#1D4E89] px-6 py-3 font-black text-white">Watch / Listen</a>}
 </div></article>)}</div></section>}
 

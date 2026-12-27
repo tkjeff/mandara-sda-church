@@ -36,7 +36,7 @@ return <main className="relative z-50 grid min-h-[calc(100vh-80px)] lg:grid-cols
 </div>
 
 <p className="mt-5 min-h-6 text-center font-extrabold text-[#8a6d1f]">{m}</p>
-<button type="button" disabled={busy} onClick={go} className="mt-2 w-full cursor-pointer rounded-full bg-gradient-to-r from-[#087443] to-[#d8b45a] py-4 text-lg font-black text-white shadow-lg transition hover:-translate-y-0.5 disabled:opacity-60">{busy?"Please wait...":(cfg.loginButton||"Login to Dashboard")}</button>
+<button type="button" disabled={busy} onClick={go} className="mt-2 w-full cursor-pointer rounded-full bg-gradient-to-r from-[#1D4E89] to-[#d8b45a] py-4 text-lg font-black text-white shadow-lg transition hover:-translate-y-0.5 disabled:opacity-60">{busy?"Please wait...":(cfg.loginButton||"Login to Dashboard")}</button>
 <p className="mt-3 text-center leading-relaxed text-[#071A33]">Need access? Ask church Admin to add you in Dashboard Users.</p>
 <p className="mt-6 border-t border-emerald-100 pt-5 text-center text-sm font-bold text-[#10294f]">{cfg.loginSecure||"Secure admin access for authorised Mandara communication team members."}</p>
 </div></section></main>}

@@ -15,7 +15,7 @@ export function FooterInfo(){const s=useSettings();return <>
 <p className="mt-4 leading-relaxed">{s.footerText||"A global church, a local family, sharing the everlasting gospel."}</p></div>
 <div><b className="text-white">Worship Service Times</b><p className="mt-3 whitespace-pre-line leading-loose">{s.serviceTimes||"Sabbath School: 9:00 AM\nDivine Worship: 11:00 AM\nPrayer Meeting: Wed 6:00 PM"}</p></div>
 <div><b className="text-white">Our Address</b><p className="mt-3 whitespace-pre-line leading-loose">{[s.address||"70 Pringle, Mandara, Harare",s.phone,s.email||"mandarasda@example.com"].filter(Boolean).join("\n")}</p>
-{s.whatsapp&&<a target="_blank" href={"https://wa.me/"+String(s.whatsapp).replace(/\D/g,"")} className="mt-4 inline-block rounded-full bg-[#d8b45a] px-6 py-3 font-black text-[#0b2e1f]">WhatsApp Church</a>}</div></>}
+{s.whatsapp&&<a target="_blank" href={"https://wa.me/"+String(s.whatsapp).replace(/\D/g,"")} className="mt-4 inline-block rounded-full bg-[#d8b45a] px-6 py-3 font-black text-[#071A33]">WhatsApp Church</a>}</div></>}
 
 export function FooterWrap({children}:any){const s=useSettings();return <footer style={{background:cleanColor(s.darkColor,"#071A33")}} className="text-emerald-50">{children}</footer>}
 

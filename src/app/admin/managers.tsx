@@ -22,7 +22,7 @@ return <div className="mt-6 grid gap-6 xl:grid-cols-[420px_1fr]">
 <select value={f.status||"draft"} onChange={e=>setF({...f,status:e.target.value})} className="mt-1 w-full rounded-xl border border-emerald-200 bg-white p-3">
 <option value="draft">Draft, not live</option><option value="published">Published live, Admin only</option></select></label>
 
-<div className="mt-5 flex gap-2"><button className="rounded-full bg-[#087443] px-6 py-3 font-black text-white">{f.id?"Update":"Save"}</button>
+<div className="mt-5 flex gap-2"><button className="rounded-full bg-[#1D4E89] px-6 py-3 font-black text-white">{f.id?"Update":"Save"}</button>
 {f.id&&<button type="button" onClick={()=>setF({status:"draft"})} className="rounded-full bg-slate-100 px-6 py-3 font-black">Cancel Edit</button>}</div>
 </form>
 <div className="rounded-3xl bg-white p-6 shadow-sm">
@@ -36,7 +36,7 @@ return <div className="mt-6 grid gap-6 xl:grid-cols-[420px_1fr]">
 <p className="mt-1 text-sm text-slate-500">{x.date||""} {x.location||x.preacher||x.leader||""}</p>
 <div className="mt-4 flex flex-wrap gap-2">
 <button onClick={()=>setF({...x})} className="rounded-full bg-[#071A33] px-4 py-2 text-sm font-black text-white">Edit</button>
-{(x.status||"published")!=="published"&&<button onClick={()=>save({type:c.pub,id:x.id},"Published live.")} className="rounded-full bg-[#087443] px-4 py-2 text-sm font-black text-white">Publish</button>}
+{(x.status||"published")!=="published"&&<button onClick={()=>save({type:c.pub,id:x.id},"Published live.")} className="rounded-full bg-[#1D4E89] px-4 py-2 text-sm font-black text-white">Publish</button>}
 {c.dup&&<button onClick={()=>save({type:c.dup,id:x.id},"Duplicated as draft.")} className="rounded-full bg-slate-100 px-4 py-2 text-sm font-black">Duplicate</button>}
 <button onClick={()=>{if(confirm("Delete permanently?"))save({type:c.del,id:x.id},"Deleted.")}} className="rounded-full bg-red-100 px-4 py-2 text-sm font-black text-red-700">Delete</button>
 </div></div></article>)}
