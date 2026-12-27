@@ -1,0 +1,20 @@
+import Sticky from "./sticky";import LayoutBlocks from "./layout-blocks";import SmallBlocks from "./small-blocks";import Nav from "./nav";import Chatbot from "./chatbot";import {HeaderBrand,FooterInfo,DesignVars,FooterWrap,FooterLinks,FooterSlogan,Copyright} from "./site-settings";
+import "./globals.css";
+const church="Seventh"+"-day Adventist Church";
+export const metadata={title:{default:"Mandara SDA Church | Growing in Faith",template:"%s | Mandara SDA Church"},description:"Mandara Seventh-day Adventist Church, Harare. Sabbath worship, Bible study, sermons, ministries, prayer, events and OneVoice27 mission.",keywords:["Mandara SDA","Seventh-day Adventist","Harare church","Sabbath","sermons","Pathfinders","OneVoice27"],icons:{icon:"/logo.webp"},openGraph:{title:"Mandara SDA Church",description:"The Everlasting Gospel Join us this Sabbath in 70 Pringle, Mandara, Harare.",type:"website",images:[{url:"/hero.jpg",width:1200,height:630,alt:"Mandara SDA Church"}]},twitter:{card:"summary_large_image",title:"Mandara SDA Church",description:"Join us this Sabbath. Sermons, ministries, prayer and events.",images:["/choir.jpg"]}};
+const links=[["Home","/"],["About Us","/churches"],["Plan Your Visit","/visit"],["Giving","/giving"],["Our Beliefs","/beliefs"],["Ministries","/departments"],["Leadership","/leadership"],["Sermons","/resources"],["Events","/events"],["News","/blog"],["Admin Login","/login"],["Contact","/contact"]];
+export default function RootLayout({children}:{children:React.ReactNode}){return <html lang="en"><body>
+<DesignVars/><SmallBlocks/><LayoutBlocks header={<header className="fixed inset-x-0 top-0 z-[100] text-white"><div className="mx-auto flex max-w-[1500px] flex-wrap items-center justify-between gap-4 px-6 py-5 lg:px-16">
+<HeaderBrand/>
+<Nav/></div></header>} chatbot={<Chatbot/>} sticky={<Sticky/>} footer={<>
+<section className="bg-white px-6 py-16">{/* BLUFF FOOTER CTA */}<div className="mx-auto flex max-w-[1300px] flex-wrap items-center justify-between gap-8 rounded-[2.5rem] bg-gradient-to-r from-[#123D2A] to-[#087443] px-10 py-12 text-white shadow-2xl">
+<div><p className="font-black tracking-[.3em] text-emerald-200">JOIN US THIS SABBATH</p><h2 className="serif mt-3 text-4xl lg:text-5xl">You Belong Here.</h2></div>
+<div className="flex gap-4"><a href="/visit" className="rounded-full bg-white px-8 py-4 font-black text-[#123D2A]">Plan Visit</a><a href="/prayer" className="rounded-full border-2 border-white px-8 py-4 font-black">Prayer</a></div></div></section>
+<FooterWrap><div className="mx-auto grid max-w-[1500px] gap-12 px-6 py-20 md:grid-cols-5">
+
+<FooterLinks/>
+<FooterInfo/>
+
+<FooterSlogan/>
+</div><div className="border-t border-white/10 px-6 py-5 text-center text-sm"><Copyright/> <span className="float-right">Privacy Policy | Terms of Use | Sitemap</span></div></FooterWrap>
+</>}>{children}</LayoutBlocks></body></html>}
