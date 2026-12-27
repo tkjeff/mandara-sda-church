@@ -69,7 +69,7 @@ export default function LocationVisual({loc,setLoc,draftButtons}:any){
    if(!el.style.position)el.style.position="relative";
    const tag=doc.createElement("div");tag.textContent="? "+(LABELS[id]||id);tag.dataset.handle="1";
    tag.title="Cling label to drag whole block";
-   tag.style.cssText="position:absolute;left:6px;top:6px;z-index:99998;background:#123D2A;color:#fff;padding:5px 14px;border-radius:999px;font:800 12px sans-serif;cursor:grab;box-shadow:0 4px 14px rgba(0,0,0,.3)";
+   tag.style.cssText="position:absolute;left:6px;top:6px;z-index:99998;background:#071A33;color:#fff;padding:5px 14px;border-radius:999px;font:800 12px sans-serif;cursor:grab;box-shadow:0 4px 14px rgba(0,0,0,.3)";
    tag.addEventListener("pointerdown",(e:any)=>{
     e.preventDefault();e.stopPropagation();setSel(id);corner(doc,el,id);
     const startY=e.clientY;const startX=e.clientX;const baseOff=getVal("offset",id)||{x:0,y:0};let target="";let after=false;
@@ -146,7 +146,7 @@ export default function LocationVisual({loc,setLoc,draftButtons}:any){
       setProp("offset",id,{x:Math.round(base.x+ev.clientX-sx),y:Math.round(base.y+ev.clientY-sy)});}};
     doc.addEventListener("pointermove",mm);doc.addEventListener("pointerup",mu);doc.addEventListener("pointercancel",mu);});});
   const bot=doc.querySelector('[data-loc="chatbot"] > div') as any;
-  if(bot&&!bot.dataset.botReady){bot.dataset.botReady="1";bot.style.cursor="not-allowed";bot.style.outline="3px solid #123D2A";bot.title="Bot locked";
+  if(bot&&!bot.dataset.botReady){bot.dataset.botReady="1";bot.style.cursor="not-allowed";bot.style.outline="3px solid #071A33";bot.title="Bot locked";
    bot.addEventListener("click",(e:any)=>{e.preventDefault();e.stopPropagation()},true);
    bot.addEventListener("pointerdown-locked",(e:any)=>{
     e.preventDefault();e.stopPropagation();setSel("chatbot");
@@ -172,12 +172,12 @@ export default function LocationVisual({loc,setLoc,draftButtons}:any){
  return <div className="mt-6 rounded-3xl bg-white p-5 shadow-sm">
   <p className="font-bold text-slate-600">Admin only. Desktop edits flow to mobile automatically. Mobile Preview edits affect mobile only, never desktop. Real webpage. <b>Small block:</b> cling title, text, button, link, picture or card and drag it, it stays at new position. Shift+drop on brother card/link only if swapping order. Shift+drag green label only if reordering sections. <b>Big block:</b> cling green ? label. <b>Bot:</b> locked bottom-right. Edge of any box = minimise/resize, drag edge shrink or grow. Orange corner = shape. Save Draft, Publish Live.</p>
   <div className="mt-4 flex flex-wrap gap-2">{Object.keys(PAGES).map(k=>
-   <button key={k} onClick={()=>{setPage(k);setSel("")}} className={"rounded-full px-4 py-2 font-black "+(page===k?"bg-[#123D2A] text-white":"bg-white text-[#123D2A]")}>{PAGES[k][0]}</button>)}
-   <button onClick={()=>setDevice("desktop")} className={"rounded-full px-4 py-2 font-black "+(device==="desktop"?"bg-[#123D2A] text-white":"bg-white text-[#123D2A]")}>Desktop</button><button onClick={()=>setDevice("mobile")} className={"rounded-full px-4 py-2 font-black "+(device==="mobile"?"bg-[#123D2A] text-white":"bg-white text-[#123D2A]")}>Mobile Preview</button><button onClick={()=>setReload(reload+1)} className="rounded-full bg-slate-800 px-4 py-2 font-black text-white">Reload Preview</button></div>
+   <button key={k} onClick={()=>{setPage(k);setSel("")}} className={"rounded-full px-4 py-2 font-black "+(page===k?"bg-[#071A33] text-white":"bg-white text-[#071A33]")}>{PAGES[k][0]}</button>)}
+   <button onClick={()=>setDevice("desktop")} className={"rounded-full px-4 py-2 font-black "+(device==="desktop"?"bg-[#071A33] text-white":"bg-white text-[#071A33]")}>Desktop</button><button onClick={()=>setDevice("mobile")} className={"rounded-full px-4 py-2 font-black "+(device==="mobile"?"bg-[#071A33] text-white":"bg-white text-[#071A33]")}>Mobile Preview</button><button onClick={()=>setReload(reload+1)} className="rounded-full bg-slate-800 px-4 py-2 font-black text-white">Reload Preview</button></div>
   <div className="mt-3 flex flex-wrap gap-2">{blocks.map((b:string)=>
    <button key={b} onClick={()=>setSel(b)} className={"rounded-full px-3 py-1 text-sm font-black "+(sel===b?"bg-white0 text-white":"bg-slate-100 text-slate-700")}>{LABELS[b]||b}{getVal("hidden",b)==="yes"?" (removed)":""}</button>)}</div>
   {sel&&<div className="mt-4 flex flex-wrap items-center gap-2 rounded-2xl bg-white p-3">
-   <b className="mr-2 text-[#123D2A]">Selected: {isSmall?sel.split("#").slice(2).join(" "):(LABELS[sel]||sel)}</b>
+   <b className="mr-2 text-[#071A33]">Selected: {isSmall?sel.split("#").slice(2).join(" "):(LABELS[sel]||sel)}</b>
    {!isSmall&&<><select value={getVal("shape",sel)||"rounded"} onChange={e=>setProp("shape",sel,e.target.value)} className={selCls}>
     <option value="rounded">Rounded</option><option value="square">Square</option><option value="pill">Pill</option><option value="arch">Arch Top</option><option value="soft">Soft Shadow</option><option value="flat">Flat</option></select>
    <select value={getVal("width",sel)||"full"} onChange={e=>setProp("width",sel,e.target.value)} className={selCls}>

@@ -27,17 +27,17 @@ export default function AllBlocks(){
   <p className="font-bold text-slate-600">Every statement and picture block on all pages, prefilled with what website shows now. Change it, Save Draft, Publish Live.</p>
   <input value={q} onChange={e=>setQ(e.target.value)} placeholder="Search blocks..." className="mt-4 w-full rounded-xl border border-emerald-200 px-4 py-3 font-bold"/>
   {Object.keys(G).map(page=><div key={page} className="mt-8">
-   <h3 className="text-2xl font-black text-[#123D2A]">{page}</h3>
+   <h3 className="text-2xl font-black text-[#071A33]">{page}</h3>
    <div className="mt-3 grid gap-3 md:grid-cols-2">{G[page].filter(match).map((t:string)=>
     <label key={t} className="block rounded-2xl bg-white p-3"><span className="text-xs font-black tracking-wide text-slate-500">SHOWING NOW: {t}</span>
      <input value={cfg.textOverrides?.[t]??t} onChange={e=>setT(t,e.target.value)} className="mt-1 w-full rounded-lg border border-emerald-200 bg-white px-3 py-2 font-bold"/></label>)}</div>
-   <h4 className="mt-5 text-lg font-black text-[#123D2A]">Pictures on {page} (same place as its words above)</h4>
+   <h4 className="mt-5 text-lg font-black text-[#071A33]">Pictures on {page} (same place as its words above)</h4>
    <div className="mt-3 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{(PAGE_IMGS[page]||[]).filter(match).map((src:string)=>
     <div key={page+src} className="rounded-2xl border-2 border-emerald-200 bg-white p-3">
      <p className="text-xs font-black tracking-wide text-slate-500">{page.toUpperCase()} PICTURE: {src}</p>
      <img src={cfg.imageOverrides?.[src]||src} alt="" className="mt-2 h-36 w-full rounded-xl object-cover"/>
-     <label className="mt-2 block text-xs font-black text-[#123D2A]">Image path / link<input value={cfg.imageOverrides?.[src]&&!String(cfg.imageOverrides[src]).startsWith("data:")?cfg.imageOverrides[src]:src} onChange={e=>setI(src,e.target.value)} className="mt-1 w-full rounded-lg border border-emerald-200 bg-white px-3 py-2 text-sm font-bold"/></label>
-     <label className="mt-2 block text-xs font-black text-[#123D2A]">Upload replacement picture<input type="file" accept="image/*" onChange={e=>upload(src,e.target.files?.[0])} className="mt-1 w-full text-sm font-bold"/></label></div>)}</div>
+     <label className="mt-2 block text-xs font-black text-[#071A33]">Image path / link<input value={cfg.imageOverrides?.[src]&&!String(cfg.imageOverrides[src]).startsWith("data:")?cfg.imageOverrides[src]:src} onChange={e=>setI(src,e.target.value)} className="mt-1 w-full rounded-lg border border-emerald-200 bg-white px-3 py-2 text-sm font-bold"/></label>
+     <label className="mt-2 block text-xs font-black text-[#071A33]">Upload replacement picture<input type="file" accept="image/*" onChange={e=>upload(src,e.target.files?.[0])} className="mt-1 w-full text-sm font-bold"/></label></div>)}</div>
    <p className="mt-2 text-xs font-bold text-slate-500">Note: a picture reused on another page changes everywhere it appears.</p></div>)}
   <div className="sticky bottom-4 mt-8 flex gap-2 rounded-full bg-white/90 p-2 shadow-2xl backdrop-blur">
    <button onClick={()=>save("draft")} className="rounded-full bg-slate-800 px-6 py-3 font-black text-white">Save Draft</button>

@@ -54,7 +54,7 @@ export default function VisualEditor(){
     {["100%","768px","390px"].map(w=><button key={w} onClick={()=>setDevice(w)} className={"rounded-full px-4 py-2 text-sm font-black "+(device===w?"bg-[#d8b45a] text-[#0b2e1f]":"bg-white/10")}>{w==="100%"?"Desktop":w==="768px"?"Tablet":"Mobile"}</button>)}
     <button onClick={draft} className="rounded-full bg-slate-800 px-5 py-2 text-sm font-black">Save Draft</button>
     <button onClick={publish} className="rounded-full bg-[#d8b45a] px-5 py-2 text-sm font-black text-[#0b2e1f]">Publish Live</button>
-    <a href="/admin" className="rounded-full bg-white px-4 py-2 text-sm font-black text-[#123D2A]">Admin</a>
+    <a href="/admin" className="rounded-full bg-white px-4 py-2 text-sm font-black text-[#071A33]">Admin</a>
    </div>
   </header>
   <div className="flex min-h-0 flex-1">

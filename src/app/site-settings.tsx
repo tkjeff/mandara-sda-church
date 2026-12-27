@@ -17,11 +17,11 @@ export function FooterInfo(){const s=useSettings();return <>
 <div><b className="text-white">Our Address</b><p className="mt-3 whitespace-pre-line leading-loose">{[s.address||"70 Pringle, Mandara, Harare",s.phone,s.email||"mandarasda@example.com"].filter(Boolean).join("\n")}</p>
 {s.whatsapp&&<a target="_blank" href={"https://wa.me/"+String(s.whatsapp).replace(/\D/g,"")} className="mt-4 inline-block rounded-full bg-[#d8b45a] px-6 py-3 font-black text-[#0b2e1f]">WhatsApp Church</a>}</div></>}
 
-export function FooterWrap({children}:any){const s=useSettings();return <footer style={{background:cleanColor(s.darkColor,"#123D2A")}} className="text-emerald-50">{children}</footer>}
+export function FooterWrap({children}:any){const s=useSettings();return <footer style={{background:cleanColor(s.darkColor,"#071A33")}} className="text-emerald-50">{children}</footer>}
 
 export function DesignVars(){const s=useSettings();useEffect(()=>{const r=document.documentElement.style;
-r.setProperty("--primary",cleanColor(s.primaryColor,"#d8b45a"));r.setProperty("--dark",cleanColor(s.darkColor,"#123D2A"));
-r.setProperty("--accent",cleanColor(s.accentColor,"#d8b45a"));r.setProperty("--light",cleanColor(s.lightColor,"#123D2A"));
+r.setProperty("--primary",cleanColor(s.primaryColor,"#d8b45a"));r.setProperty("--dark",cleanColor(s.darkColor,"#071A33"));
+r.setProperty("--accent",cleanColor(s.accentColor,"#d8b45a"));r.setProperty("--light",cleanColor(s.lightColor,"#071A33"));
 r.setProperty("--heading-font",s.headingFont||"Georgia");r.setProperty("--body-font",s.bodyFont||"Arial");
 r.setProperty("--btn-radius",(s.buttonRadius||999)+"px");r.setProperty("--card-radius",(s.cardRadius||24)+"px");r.setProperty("--image-radius",(s.imageRadius||28)+"px");r.setProperty("--input-radius",(s.inputRadius||12)+"px");r.setProperty("--shadow",(s.shadowStrength||14)+"px")},[s]);return null}
 
