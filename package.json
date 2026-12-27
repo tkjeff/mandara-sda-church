@@ -1,5 +1,5 @@
 {
-  "name": "southerton-sda-church",
+  "name": "mandara-sda-church",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -26,4 +26,5 @@
     "typescript": "^5"
   }
 }
+
 
