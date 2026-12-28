@@ -5,11 +5,11 @@ useEffect(()=>{fetch("/api/public").then(r=>r.json()).then(j=>setH(j.content?.fi
 if(!h.announcementTitle&&!h.oneVoiceTitle)return null;
 return <>{h.announcementTitle&&<section className="bg-white px-6 py-10 text-center">
 <p className="font-extrabold tracking-[.3em] text-emerald-700">CHURCH ANNOUNCEMENT</p>
-<h2 className="mt-2 text-4xl font-black text-[#071A33]">{h.announcementTitle}</h2>
+<h2 className="mt-2 text-4xl font-black text-[#160A2E]">{h.announcementTitle}</h2>
 <p className="mx-auto mt-3 max-w-3xl text-lg text-slate-700">{h.announcementText}</p></section>}
 {h.oneVoiceTitle&&<section className="mx-auto grid max-w-[1300px] items-center gap-10 px-6 py-16 lg:grid-cols-2">
 <img src={h.oneVoiceImage||"/onevoice27-zim.jpg"} alt="" className="h-96 w-full rounded-3xl object-cover"/>
-<div><p className="font-extrabold tracking-[.3em] text-[#d8b45a]">MISSION</p>
-<h2 className="mt-3 text-5xl font-normal text-[#071A33]">{h.oneVoiceTitle}</h2>
+<div><p className="font-extrabold tracking-[.3em] text-[#E0A458]">MISSION</p>
+<h2 className="mt-3 text-5xl font-normal text-[#160A2E]">{h.oneVoiceTitle}</h2>
 <p className="mt-5 text-lg leading-loose text-slate-600">{h.oneVoiceText}</p>
-<a href="/events" className="mt-7 inline-block rounded-full bg-[#1D4E89] px-8 py-4 font-black text-white">See Events</a></div></section>}</>}
+<a href="/events" className="mt-7 inline-block rounded-full bg-[#6D4AC8] px-8 py-4 font-black text-white">See Events</a></div></section>}</>}

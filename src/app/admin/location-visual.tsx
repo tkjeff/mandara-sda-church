@@ -18,7 +18,7 @@ export default function LocationVisual({loc,setLoc,draftButtons}:any){
   if(getComputedStyle(el).position==="static")el.style.position="relative";
   const h=doc.createElement("div");h.dataset.corner="1";h.dataset.handle="1";h.textContent="?";
   h.title="Drag: shape roundness";
-  h.style.cssText="position:absolute;right:2px;bottom:2px;z-index:99999;background:#d8b45a;color:#fff;width:30px;height:30px;border-radius:999px;display:flex;align-items:center;justify-content:center;cursor:nwse-resize;font-size:16px;box-shadow:0 4px 14px rgba(0,0,0,.35)";
+  h.style.cssText="position:absolute;right:2px;bottom:2px;z-index:99999;background:#E0A458;color:#fff;width:30px;height:30px;border-radius:999px;display:flex;align-items:center;justify-content:center;cursor:nwse-resize;font-size:16px;box-shadow:0 4px 14px rgba(0,0,0,.35)";
   h.addEventListener("pointerdown",(e:any)=>{
    e.preventDefault();e.stopPropagation();
    const sx=e.clientX;const startR=Number(getVal("radius",id)??24);
@@ -69,12 +69,12 @@ export default function LocationVisual({loc,setLoc,draftButtons}:any){
    if(!el.style.position)el.style.position="relative";
    const tag=doc.createElement("div");tag.textContent="? "+(LABELS[id]||id);tag.dataset.handle="1";
    tag.title="Cling label to drag whole block";
-   tag.style.cssText="position:absolute;left:6px;top:6px;z-index:99998;background:#071A33;color:#fff;padding:5px 14px;border-radius:999px;font:800 12px sans-serif;cursor:grab;box-shadow:0 4px 14px rgba(0,0,0,.3)";
+   tag.style.cssText="position:absolute;left:6px;top:6px;z-index:99998;background:#160A2E;color:#fff;padding:5px 14px;border-radius:999px;font:800 12px sans-serif;cursor:grab;box-shadow:0 4px 14px rgba(0,0,0,.3)";
    tag.addEventListener("pointerdown",(e:any)=>{
     e.preventDefault();e.stopPropagation();setSel(id);corner(doc,el,id);
     const startY=e.clientY;const startX=e.clientX;const baseOff=getVal("offset",id)||{x:0,y:0};let target="";let after=false;
     const line=doc.createElement("div");
-    line.style.cssText="position:fixed;left:0;right:0;height:6px;background:#d8b45a;z-index:99999;pointer-events:none;display:none";
+    line.style.cssText="position:fixed;left:0;right:0;height:6px;background:#E0A458;z-index:99999;pointer-events:none;display:none";
     doc.body.appendChild(line);el.style.opacity=".7";
     const mm=(ev:any)=>{
      if(!ev.shiftKey)el.style.transform="translate("+(baseOff.x+ev.clientX-startX)+"px,"+(baseOff.y+ev.clientY-startY)+"px)";
@@ -110,7 +110,7 @@ export default function LocationVisual({loc,setLoc,draftButtons}:any){
   smalls.forEach(({el,id}:any)=>{
    if(el.dataset.smallReady)return;el.dataset.smallReady="1";
    el.style.cursor="grab";
-   el.addEventListener("mouseover",(e:any)=>{e.stopPropagation();el.style.outline="3px solid #d8b45a";el.style.outlineOffset="2px"});
+   el.addEventListener("mouseover",(e:any)=>{e.stopPropagation();el.style.outline="3px solid #E0A458";el.style.outlineOffset="2px"});
    el.addEventListener("mouseout",()=>{el.style.outline=""});
    el.addEventListener("click",(e:any)=>{e.preventDefault();e.stopPropagation()},true);
    el.addEventListener("pointerdown",(e:any)=>{
@@ -127,7 +127,7 @@ export default function LocationVisual({loc,setLoc,draftButtons}:any){
      el.style.zIndex="99997";el.style.position=el.style.position||"relative";
      sibTarget=siblings.map((s:any)=>({s,r:s.el.getBoundingClientRect()}))
       .find(({r}:any)=>ev.clientX>=r.left&&ev.clientX<=r.right&&ev.clientY>=r.top&&ev.clientY<=r.bottom)?.s||null;
-     siblings.forEach((s:any)=>s.el.style.outline=s===sibTarget?"4px solid #d8b45a":"");};
+     siblings.forEach((s:any)=>s.el.style.outline=s===sibTarget?"4px solid #E0A458":"");};
     const mu=(ev:any)=>{
      doc.removeEventListener("pointermove",mm);doc.removeEventListener("pointerup",mu);doc.removeEventListener("pointercancel",mu);
      siblings.forEach((s:any)=>s.el.style.outline="");
@@ -146,7 +146,7 @@ export default function LocationVisual({loc,setLoc,draftButtons}:any){
       setProp("offset",id,{x:Math.round(base.x+ev.clientX-sx),y:Math.round(base.y+ev.clientY-sy)});}};
     doc.addEventListener("pointermove",mm);doc.addEventListener("pointerup",mu);doc.addEventListener("pointercancel",mu);});});
   const bot=doc.querySelector('[data-loc="chatbot"] > div') as any;
-  if(bot&&!bot.dataset.botReady){bot.dataset.botReady="1";bot.style.cursor="not-allowed";bot.style.outline="3px solid #071A33";bot.title="Bot locked";
+  if(bot&&!bot.dataset.botReady){bot.dataset.botReady="1";bot.style.cursor="not-allowed";bot.style.outline="3px solid #160A2E";bot.title="Bot locked";
    bot.addEventListener("click",(e:any)=>{e.preventDefault();e.stopPropagation()},true);
    bot.addEventListener("pointerdown-locked",(e:any)=>{
     e.preventDefault();e.stopPropagation();setSel("chatbot");
@@ -158,7 +158,7 @@ export default function LocationVisual({loc,setLoc,draftButtons}:any){
       setLoc((p:any)=>device==="mobile"?{...p,mobile:{...(p.mobile||{}),botPos:{left:Math.round(rr.left/doc.documentElement.clientWidth*1000)/10,top:Math.round(rr.top/doc.documentElement.clientHeight*1000)/10}}}:{...p,botPos:{left:Math.round(rr.left/doc.documentElement.clientWidth*1000)/10,top:Math.round(rr.top/doc.documentElement.clientHeight*1000)/10}});}};
     doc.addEventListener("pointermove",mm);doc.addEventListener("pointerup",mu);doc.addEventListener("pointercancel",mu);});}
   const sticky=doc.querySelector('[data-loc="sticky"] > nav') as any;
-  if(sticky&&!sticky.dataset.stickyReady){sticky.dataset.stickyReady="1";sticky.style.outline="3px dashed #d8b45a";
+  if(sticky&&!sticky.dataset.stickyReady){sticky.dataset.stickyReady="1";sticky.style.outline="3px dashed #E0A458";
    sticky.addEventListener("pointerdown",(e:any)=>{
     if(e.target!==sticky)return;
     e.preventDefault();setSel("sticky");const sy=e.clientY;const base=Number((device==="mobile"?(loc.mobile?.stickyBottom??loc.stickyBottom):loc.stickyBottom)??12);
@@ -172,12 +172,12 @@ export default function LocationVisual({loc,setLoc,draftButtons}:any){
  return <div className="mt-6 rounded-3xl bg-white p-5 shadow-sm">
   <p className="font-bold text-slate-600">Admin only. Desktop edits flow to mobile automatically. Mobile Preview edits affect mobile only, never desktop. Real webpage. <b>Small block:</b> cling title, text, button, link, picture or card and drag it, it stays at new position. Shift+drop on brother card/link only if swapping order. Shift+drag green label only if reordering sections. <b>Big block:</b> cling green ? label. <b>Bot:</b> locked bottom-right. Edge of any box = minimise/resize, drag edge shrink or grow. Orange corner = shape. Save Draft, Publish Live.</p>
   <div className="mt-4 flex flex-wrap gap-2">{Object.keys(PAGES).map(k=>
-   <button key={k} onClick={()=>{setPage(k);setSel("")}} className={"rounded-full px-4 py-2 font-black "+(page===k?"bg-[#071A33] text-white":"bg-white text-[#071A33]")}>{PAGES[k][0]}</button>)}
-   <button onClick={()=>setDevice("desktop")} className={"rounded-full px-4 py-2 font-black "+(device==="desktop"?"bg-[#071A33] text-white":"bg-white text-[#071A33]")}>Desktop</button><button onClick={()=>setDevice("mobile")} className={"rounded-full px-4 py-2 font-black "+(device==="mobile"?"bg-[#071A33] text-white":"bg-white text-[#071A33]")}>Mobile Preview</button><button onClick={()=>setReload(reload+1)} className="rounded-full bg-slate-800 px-4 py-2 font-black text-white">Reload Preview</button></div>
+   <button key={k} onClick={()=>{setPage(k);setSel("")}} className={"rounded-full px-4 py-2 font-black "+(page===k?"bg-[#160A2E] text-white":"bg-white text-[#160A2E]")}>{PAGES[k][0]}</button>)}
+   <button onClick={()=>setDevice("desktop")} className={"rounded-full px-4 py-2 font-black "+(device==="desktop"?"bg-[#160A2E] text-white":"bg-white text-[#160A2E]")}>Desktop</button><button onClick={()=>setDevice("mobile")} className={"rounded-full px-4 py-2 font-black "+(device==="mobile"?"bg-[#160A2E] text-white":"bg-white text-[#160A2E]")}>Mobile Preview</button><button onClick={()=>setReload(reload+1)} className="rounded-full bg-slate-800 px-4 py-2 font-black text-white">Reload Preview</button></div>
   <div className="mt-3 flex flex-wrap gap-2">{blocks.map((b:string)=>
    <button key={b} onClick={()=>setSel(b)} className={"rounded-full px-3 py-1 text-sm font-black "+(sel===b?"bg-white0 text-white":"bg-slate-100 text-slate-700")}>{LABELS[b]||b}{getVal("hidden",b)==="yes"?" (removed)":""}</button>)}</div>
   {sel&&<div className="mt-4 flex flex-wrap items-center gap-2 rounded-2xl bg-white p-3">
-   <b className="mr-2 text-[#071A33]">Selected: {isSmall?sel.split("#").slice(2).join(" "):(LABELS[sel]||sel)}</b>
+   <b className="mr-2 text-[#160A2E]">Selected: {isSmall?sel.split("#").slice(2).join(" "):(LABELS[sel]||sel)}</b>
    {!isSmall&&<><select value={getVal("shape",sel)||"rounded"} onChange={e=>setProp("shape",sel,e.target.value)} className={selCls}>
     <option value="rounded">Rounded</option><option value="square">Square</option><option value="pill">Pill</option><option value="arch">Arch Top</option><option value="soft">Soft Shadow</option><option value="flat">Flat</option></select>
    <select value={getVal("width",sel)||"full"} onChange={e=>setProp("width",sel,e.target.value)} className={selCls}>
@@ -186,7 +186,7 @@ export default function LocationVisual({loc,setLoc,draftButtons}:any){
     <option value="left">Left</option><option value="center">Center</option><option value="right">Right</option></select></>}
    <label className="text-sm font-bold">Roundness <input type="range" min="0" max="160" value={Number(getVal("radius",sel)??24)} onChange={e=>setProp("radius",sel,Number(e.target.value))}/></label>
    {isSmall&&<button onClick={()=>setProp("offset",sel,{x:0,y:0})} className="rounded-full bg-white px-4 py-2 font-black">Reset Position</button>}
-   <button onClick={()=>setProp("hidden",sel,hid?"no":"yes")} className={"rounded-full px-4 py-2 font-black text-white "+(hid?"bg-[#1D4E89]":"bg-red-600")}>{hid?"Show":"Remove"}</button>
+   <button onClick={()=>setProp("hidden",sel,hid?"no":"yes")} className={"rounded-full px-4 py-2 font-black text-white "+(hid?"bg-[#6D4AC8]":"bg-red-600")}>{hid?"Show":"Remove"}</button>
   </div>}
   <iframe key={page+reload+device} ref={frame} src={PAGES[page][1]} onLoad={setup} title="Visual location editor" style={device==="mobile"?{width:390,maxWidth:"100%",marginLeft:"auto",marginRight:"auto",display:"block"}:undefined} className="mt-4 h-[780px] w-full rounded-2xl border-4 border-emerald-100 bg-white"/>
   <div className="mt-4">{draftButtons("location",loc)}</div>

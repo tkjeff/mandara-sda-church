@@ -1,86 +1,86 @@
 @import url("https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500&family=Manrope:wght@400;600;700;800&display=swap");
 @import "tailwindcss";
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:white;color:#071A33;font-family:Manrope,Arial,sans-serif;overflow-x:hidden}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:white;color:#160A2E;font-family:Manrope,Arial,sans-serif;overflow-x:hidden}
 h1,h2,.serif{font-family:Fraunces,Georgia,serif}
 input,textarea,select{background:white!important;color:black!important}
-.glass{background:white;border:1px solid #dbeafe;box-shadow:0 18px 45px rgba(11,79,124,.08)}
+.glass{background:white;border:1px solid #EDE7FA;box-shadow:0 18px 45px rgba(11,79,124,.08)}
 @keyframes slowzoom{from{transform:scale(1)}to{transform:scale(1.08)}}
 .slowzoom{animation:slowzoom 9s ease-in-out infinite alternate}
-@keyframes kenburns{from{transform:scale(1) translateX(0)}to{transform:scale(1.12) translateX(-1.5%)}} .motion-img{animation:kenburns 14s ease-in-out infinite alternate;transition:transform .6s ease,filter .6s ease} a:hover .motion-img{filter:brightness(1.06)} @keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}} main section{animation:fadeup .9s ease both}body{background:#071A33!important}
-header{background:#071A33!important;color:white!important}
-header a,header b{color:white!important} header small{color:#e3c37a!important}
-main{background:#071A33!important;color:white!important}
-main .bg-white{background:#071A33!important}
-main .bg-\[\#EEF3FA\]{background:#1E40AF!important}
-main .text-\[\#071A33\],main .text-\[\#071A33\]{color:white!important}
-main .text-[#1E2A3A]/70{color:#bfdbfe!important}
+@keyframes kenburns{from{transform:scale(1) translateX(0)}to{transform:scale(1.12) translateX(-1.5%)}} .motion-img{animation:kenburns 14s ease-in-out infinite alternate;transition:transform .6s ease,filter .6s ease} a:hover .motion-img{filter:brightness(1.06)} @keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}} main section{animation:fadeup .9s ease both}body{background:#160A2E!important}
+header{background:#160A2E!important;color:white!important}
+header a,header b{color:white!important} header small{color:#F0C48A!important}
+main{background:#160A2E!important;color:white!important}
+main .bg-white{background:#160A2E!important}
+main .bg-\[\#F6F1E7\]{background:#3B1D6E!important}
+main .text-\[\#160A2E\],main .text-\[\#160A2E\]{color:white!important}
+main .text-[#2A1E3F]/70{color:#DDD3F5!important}
 main .border-emerald-50{border-color:rgba(125,211,252,.25)!important}
-main img.motion-img{border:6px solid rgba(255,255,255,.9);outline:2px solid #2A6CB6;box-shadow:0 24px 60px rgba(0,0,0,.45)}
+main img.motion-img{border:6px solid rgba(255,255,255,.9);outline:2px solid #8B6FE8;box-shadow:0 24px 60px rgba(0,0,0,.45)}
 main section:first-child{margin:28px;border-radius:2rem;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.5)}
 main section:first-child img{border:none!important;outline:none}main img.motion-img{border-radius:999px 999px 28px 28px!important} main section:first-child{border-radius:56px 12px 56px 12px!important} main a{border-radius:28px} main section{border-radius:0}
 input:-webkit-autofill{-webkit-box-shadow:0 0 0 1000px white inset;-webkit-text-fill-color:#000;caret-color:#000}
 
 /* READABILITY FIX */
-.text-[#1E2A3A]/70{color:#071A33!important}
-.text-[#1E2A3A]/60{color:#2c4a63!important}
+.text-[#2A1E3F]/70{color:#160A2E!important}
+.text-[#2A1E3F]/60{color:#2c4a63!important}
 .bg-white\/84{background-color:rgba(255,255,255,.96)!important}
 .bg-white\/92,.bg-white\/88{background-color:#ffffff!important}
 p{line-height:1.75}
 
 /* ===== WORLD CLASS DESIGN SYSTEM V3 ===== */
-body{background:#071A33!important}
-main{background:linear-gradient(180deg,#071A33,#071A33)!important;color:#eaf6ff!important}
+body{background:#160A2E!important}
+main{background:linear-gradient(180deg,#160A2E,#160A2E)!important;color:#eaf6ff!important}
 /* White cards stay WHITE with deep navy readable text */
-main .bg-white{background:#ffffff!important;color:#071A33!important;border:1px solid #BFDBFE;box-shadow:0 14px 36px rgba(0,0,0,.28)}
-main .bg-white\/92,main .bg-white\/88,main .bg-white\/95,main .bg-white\/84{background:#ffffff!important;color:#071A33!important;border:1px solid #BFDBFE;box-shadow:0 14px 36px rgba(0,0,0,.28)}
-main .bg-\[\#EEF3FA\]{background:#DBEAFE!important;color:#071A33!important}
-main .bg-\[\#EEF3FA\]\/85{background:#DBEAFE!important;color:#071A33!important}
+main .bg-white{background:#ffffff!important;color:#160A2E!important;border:1px solid #DDD3F5;box-shadow:0 14px 36px rgba(0,0,0,.28)}
+main .bg-white\/92,main .bg-white\/88,main .bg-white\/95,main .bg-white\/84{background:#ffffff!important;color:#160A2E!important;border:1px solid #DDD3F5;box-shadow:0 14px 36px rgba(0,0,0,.28)}
+main .bg-\[\#F6F1E7\]{background:#EDE7FA!important;color:#160A2E!important}
+main .bg-\[\#F6F1E7\]\/85{background:#EDE7FA!important;color:#160A2E!important}
 /* Text inside light cards: deep navy, high contrast */
-main .bg-white .text-\[\#071A33\],main .bg-white\/92 .text-\[\#071A33\],main .bg-white\/88 .text-\[\#071A33\],main .bg-\[\#EEF3FA\] .text-\[\#071A33\]{color:#071A33!important}
-main .bg-white .text-[#1E2A3A]/70,main .bg-white\/92 .text-[#1E2A3A]/70,main .bg-white\/88 .text-[#1E2A3A]/70,main .bg-\[\#EEF3FA\] .text-[#1E2A3A]/70{color:#071A33!important}
-main .bg-white .text-\[\#2A6CB6\],main .bg-white\/92 .text-\[\#2A6CB6\],main .bg-\[\#EEF3FA\] .text-\[\#2A6CB6\]{color:#1D4E89!important;font-weight:800}
-main .bg-white .text-\[\#1D4E89\],main .bg-\[\#EEF3FA\] .text-\[\#1D4E89\]{color:#071A33!important}
-main .bg-white p,main .bg-white\/92 p,main .bg-\[\#EEF3FA\] p{color:#071A33}
-main .bg-white h1,main .bg-white h2,main .bg-white h3,main .bg-white\/92 h2,main .bg-white\/92 h3{color:#071A33!important}
+main .bg-white .text-\[\#160A2E\],main .bg-white\/92 .text-\[\#160A2E\],main .bg-white\/88 .text-\[\#160A2E\],main .bg-\[\#F6F1E7\] .text-\[\#160A2E\]{color:#160A2E!important}
+main .bg-white .text-[#2A1E3F]/70,main .bg-white\/92 .text-[#2A1E3F]/70,main .bg-white\/88 .text-[#2A1E3F]/70,main .bg-\[\#F6F1E7\] .text-[#2A1E3F]/70{color:#160A2E!important}
+main .bg-white .text-\[\#8B6FE8\],main .bg-white\/92 .text-\[\#8B6FE8\],main .bg-\[\#F6F1E7\] .text-\[\#8B6FE8\]{color:#6D4AC8!important;font-weight:800}
+main .bg-white .text-\[\#6D4AC8\],main .bg-\[\#F6F1E7\] .text-\[\#6D4AC8\]{color:#160A2E!important}
+main .bg-white p,main .bg-white\/92 p,main .bg-\[\#F6F1E7\] p{color:#160A2E}
+main .bg-white h1,main .bg-white h2,main .bg-white h3,main .bg-white\/92 h2,main .bg-white\/92 h3{color:#160A2E!important}
 /* Text directly on dark background: light, high contrast */
-main .text-[#1E2A3A]/70{color:#BFDBFE!important}
-main .text-\[\#2A6CB6\]{color:#E3C37A!important;font-weight:800}
-main .text-\[\#071A33\]{color:#ffffff!important}
-main .text-\[\#1D4E89\]{color:#BFDBFE!important}
+main .text-[#2A1E3F]/70{color:#DDD3F5!important}
+main .text-\[\#8B6FE8\]{color:#F0C48A!important;font-weight:800}
+main .text-\[\#160A2E\]{color:#ffffff!important}
+main .text-\[\#6D4AC8\]{color:#DDD3F5!important}
 main h1,main h2{color:#ffffff}
-main .bg-white h1,main .bg-white h2{color:#071A33!important}
+main .bg-white h1,main .bg-white h2{color:#160A2E!important}
 /* Login inputs: same light background, dark text, clear focus */
-main input,main textarea,main select{background:#EEF3FA!important;color:#071A33!important;border:2px solid #cfe3f2}
-main input:focus,main textarea:focus{border-color:#2A6CB6!important;background:#ffffff!important;outline:none}
+main input,main textarea,main select{background:#F6F1E7!important;color:#160A2E!important;border:2px solid #cfe3f2}
+main input:focus,main textarea:focus{border-color:#8B6FE8!important;background:#ffffff!important;outline:none}
 main input::placeholder{color:#4a6b84!important}
 /* Professional polish */
 main section{animation:fadeup .9s ease both}
 a,button{transition:all .25s ease}
-::selection{background:#2A6CB6;color:white}
+::selection{background:#8B6FE8;color:white}
 
 /* Adventist Assistant green flicker */
-@keyframes botflicker{0%,100%{background:#059669;box-shadow:0 0 0 0 rgba(16,185,129,.85),0 18px 40px rgba(0,0,0,.35);transform:scale(1)}50%{background:#2A6CB6;box-shadow:0 0 0 14px rgba(16,185,129,0),0 0 34px rgba(16,185,129,.95);transform:scale(1.045)}}
+@keyframes botflicker{0%,100%{background:#059669;box-shadow:0 0 0 0 rgba(16,185,129,.85),0 18px 40px rgba(0,0,0,.35);transform:scale(1)}50%{background:#8B6FE8;box-shadow:0 0 0 14px rgba(16,185,129,0),0 0 34px rgba(16,185,129,.95);transform:scale(1.045)}}
 .bot-flicker{animation:botflicker 1.15s ease-in-out infinite}
-.bot-flicker:hover{animation:none;background:#1D4E89}
+.bot-flicker:hover{animation:none;background:#6D4AC8}
 
 /* Hero + header readability */
-header small{color:#e3c37a!important}
-main .bg-white\/80{background:#ffffff!important;color:#071A33!important}
+header small{color:#F0C48A!important}
+main .bg-white\/80{background:#ffffff!important;color:#160A2E!important}
 main section:first-child{margin:0!important}
 
 /* SOUTHERON WHITE GREEN THEME */
 body{background:#ffffff!important}
-main{background:linear-gradient(180deg,#ffffff,#EEF3FA)!important;color:#071A33!important}
-main h1:not(.text-white),main h2:not(.text-white),main h3:not(.text-white){color:#071A33!important}
-main .text-[#1E2A3A]/70{color:#1E40AF!important}
-main .text-\[\#2A6CB6\]{color:#1D4E89!important}
+main{background:linear-gradient(180deg,#ffffff,#F6F1E7)!important;color:#160A2E!important}
+main h1:not(.text-white),main h2:not(.text-white),main h3:not(.text-white){color:#160A2E!important}
+main .text-[#2A1E3F]/70{color:#3B1D6E!important}
+main .text-\[\#8B6FE8\]{color:#6D4AC8!important}
 main .bg-white{box-shadow:0 14px 36px rgba(21,128,61,.14)}
-footer{background:#071A33!important}
+footer{background:#160A2E!important}
 
 /* MANDARA BEAUTY */
-html{scroll-behavior:smooth}body{background:#fff;color:#071A33;-webkit-font-smoothing:antialiased}
-::selection{background:#1D4E89;color:#fff}
-::-webkit-scrollbar{width:11px}::-webkit-scrollbar-track{background:#EEF3FA}::-webkit-scrollbar-thumb{background:linear-gradient(#2A6CB6,#071A33);border-radius:99px}
+html{scroll-behavior:smooth}body{background:#fff;color:#160A2E;-webkit-font-smoothing:antialiased}
+::selection{background:#6D4AC8;color:#fff}
+::-webkit-scrollbar{width:11px}::-webkit-scrollbar-track{background:#F6F1E7}::-webkit-scrollbar-thumb{background:linear-gradient(#8B6FE8,#160A2E);border-radius:99px}
 h1,h2{letter-spacing:-.02em}.serif{font-family:Fraunces,Georgia,serif}
 main img{transition:transform .8s cubic-bezier(.2,.8,.2,1)}
 main a{transition:all .35s cubic-bezier(.2,.8,.2,1)}
@@ -89,21 +89,21 @@ main article:hover{transform:translateY(-8px);box-shadow:0 28px 60px -22px rgba(
 main article:hover img{transform:scale(1.06)}
 
 /* MANDARA PREMIUM NAVY */
-:root{--forest:#071A33;--emerald:#1D4E89;--sage:#E6EDF7;--mint:#EEF3FA;--charcoal:#1E2A3A}
+:root{--forest:#160A2E;--emerald:#6D4AC8;--sage:#EFE9F8;--mint:#F6F1E7;--charcoal:#2A1E3F}
 html{scroll-behavior:smooth}body{background:#fff;color:var(--charcoal);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
-::selection{background:#1D4E89;color:#fff}
-::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:#EEF3FA}::-webkit-scrollbar-thumb{background:#071A33;border-radius:99px}
-h1,h2,h3{color:#071A33;letter-spacing:-.025em}
+::selection{background:#6D4AC8;color:#fff}
+::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:#F6F1E7}::-webkit-scrollbar-thumb{background:#160A2E;border-radius:99px}
+h1,h2,h3{color:#160A2E;letter-spacing:-.025em}
 .serif{font-family:Fraunces,Georgia,serif}
 main section{scroll-margin-top:110px}
 main img{transition:transform .9s cubic-bezier(.2,.8,.2,1),filter .6s}
 main a,main button{transition:all .35s cubic-bezier(.2,.8,.2,1)}
-main article{background:#fff;border:1px solid #E6EDF7;transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s}
+main article{background:#fff;border:1px solid #EFE9F8;transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s}
 main article:hover{transform:translateY(-6px);box-shadow:0 30px 60px -28px rgba(18,61,42,.35)}
 main article:hover img{transform:scale(1.05)}
 header{backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.14)}
 footer a{opacity:.88}footer a:hover{opacity:1;transform:translateX(3px)}
-input,textarea,select{outline:none}input:focus,textarea:focus,select:focus{border-color:#1D4E89!important;box-shadow:0 0 0 4px #E6EDF7}
+input,textarea,select{outline:none}input:focus,textarea:focus,select:focus{border-color:#6D4AC8!important;box-shadow:0 0 0 4px #EFE9F8}
 @media(max-width:640px){h1{line-height:1.02!important}}
 
 /* MANDARA-PERFECT full bleed */
@@ -158,32 +158,32 @@ main{background:transparent!important}
 body{font-family:Manrope,Arial,sans-serif!important;letter-spacing:.01em}
 h1,h2,h3,.serif{font-family:Fraunces,Georgia,serif!important;font-weight:600!important;letter-spacing:-.015em!important}
 h1{line-height:1.02!important} h2{line-height:1.08!important}
-header{background:rgba(4,12,28,.9)!important;backdrop-filter:blur(14px);border-bottom:1px solid rgba(216,180,90,.45)}
+header{background:rgba(18,8,38,.9)!important;backdrop-filter:blur(14px);border-bottom:1px solid rgba(224,164,88,.45)}
 header nav a,header nav button{border-radius:2px!important;text-transform:uppercase;letter-spacing:.18em!important;font-weight:800!important}
 main a.rounded-full,main button.rounded-full,footer a.rounded-full{border-radius:2px!important;text-transform:uppercase;letter-spacing:.14em;font-size:.82em}
-main .bg-white,main .bg-white\/92,main .bg-white\/88,main .bg-white\/95{border-radius:4px!important;border-top:3px solid #D8B45A!important;box-shadow:0 24px 50px rgba(0,0,0,.35)!important}
+main .bg-white,main .bg-white\/92,main .bg-white\/88,main .bg-white\/95{border-radius:4px!important;border-top:3px solid #E0A458!important;box-shadow:0 24px 50px rgba(0,0,0,.35)!important}
 main section:first-child{border-radius:4px!important}
-.text-emerald-200{color:#E3C37A!important}
+.text-emerald-200{color:#F0C48A!important}
 p{line-height:1.85}
-::selection{background:#D8B45A;color:#071A33}
+::selection{background:#E0A458;color:#160A2E}
 
 /* ===== MANDARA OBSERVATORY JOURNEY ===== */
-main{background-image:radial-gradient(rgba(255,255,255,.35) 1px,transparent 1px),radial-gradient(rgba(216,180,90,.25) 1px,transparent 1px)!important;background-size:90px 90px,140px 140px;background-position:0 0,40px 60px}
+main{background-image:radial-gradient(rgba(255,255,255,.35) 1px,transparent 1px),radial-gradient(rgba(224,164,88,.25) 1px,transparent 1px)!important;background-size:90px 90px,140px 140px;background-position:0 0,40px 60px}
 [data-loc="hero"] h1{font-style:normal!important;text-transform:uppercase}
-[data-loc="hero"] .grid{gap:0!important;border-top:1px solid rgba(216,180,90,.6)}
-[data-loc="hero"] .grid>a{border-radius:0!important;background:rgba(3,11,29,.55)!important;border:0!important;border-left:1px solid rgba(255,255,255,.18)!important}
+[data-loc="hero"] .grid{gap:0!important;border-top:1px solid rgba(224,164,88,.6)}
+[data-loc="hero"] .grid>a{border-radius:0!important;background:rgba(13,5,30,.55)!important;border:0!important;border-left:1px solid rgba(255,255,255,.18)!important}
 [data-loc="welcome"],[data-loc="ministries"],[data-loc="sermonsEvents"],[data-loc="faith"],[data-loc="impact"]{position:relative}
-[data-loc="welcome"]::before,[data-loc="ministries"]::before,[data-loc="sermonsEvents"]::before,[data-loc="faith"]::before{position:absolute;top:10px;right:24px;font-family:Fraunces,Georgia,serif;font-size:110px;line-height:1;color:transparent;-webkit-text-stroke:1px rgba(216,180,90,.35);pointer-events:none}
+[data-loc="welcome"]::before,[data-loc="ministries"]::before,[data-loc="sermonsEvents"]::before,[data-loc="faith"]::before{position:absolute;top:10px;right:24px;font-family:Fraunces,Georgia,serif;font-size:110px;line-height:1;color:transparent;-webkit-text-stroke:1px rgba(224,164,88,.35);pointer-events:none}
 [data-loc="welcome"]::before{content:"01"}[data-loc="ministries"]::before{content:"02"}[data-loc="sermonsEvents"]::before{content:"03"}[data-loc="faith"]::before{content:"04"}
 [data-loc="ministries"] .text-center,[data-loc="faith"] .text-center{text-align:left!important}
 [data-loc="ministries"] .text-center>div{margin-left:0!important}
 [data-loc="ministries"] .grid,[data-loc="faith"] .grid{grid-template-columns:1fr!important;gap:0!important;counter-reset:mandara}
 @media(min-width:1024px){[data-loc="ministries"] .grid,[data-loc="faith"] .grid{grid-template-columns:1fr 1fr!important;column-gap:56px!important}}
-[data-loc="ministries"] .grid>a,[data-loc="faith"] .grid>a{display:flex!important;align-items:stretch;border-radius:0!important;background:transparent!important;box-shadow:none!important;border:0!important;border-top:1px solid rgba(216,180,90,.45)!important;color:#fff!important;counter-increment:mandara}
-[data-loc="ministries"] .grid>a::before,[data-loc="faith"] .grid>a::before{content:counter(mandara,decimal-leading-zero);font-family:Fraunces,Georgia,serif;font-style:italic;color:#D8B45A;padding:24px 10px 0 0;font-size:20px}
-[data-loc="ministries"] .grid>a img,[data-loc="faith"] .grid>a img{width:150px!important;height:auto!important;min-height:150px;border-radius:999px 999px 0 0!important;border:0!important;outline:1px solid rgba(216,180,90,.6)!important}
+[data-loc="ministries"] .grid>a,[data-loc="faith"] .grid>a{display:flex!important;align-items:stretch;border-radius:0!important;background:transparent!important;box-shadow:none!important;border:0!important;border-top:1px solid rgba(224,164,88,.45)!important;color:#fff!important;counter-increment:mandara}
+[data-loc="ministries"] .grid>a::before,[data-loc="faith"] .grid>a::before{content:counter(mandara,decimal-leading-zero);font-family:Fraunces,Georgia,serif;font-style:italic;color:#E0A458;padding:24px 10px 0 0;font-size:20px}
+[data-loc="ministries"] .grid>a img,[data-loc="faith"] .grid>a img{width:150px!important;height:auto!important;min-height:150px;border-radius:999px 999px 0 0!important;border:0!important;outline:1px solid rgba(224,164,88,.6)!important}
 [data-loc="ministries"] .grid>a b,[data-loc="faith"] .grid>a b{font-family:Fraunces,Georgia,serif;font-size:26px!important;color:#fff!important}
-[data-loc="ministries"] .grid>a p,[data-loc="faith"] .grid>a p{color:#BFDBFE!important}
+[data-loc="ministries"] .grid>a p,[data-loc="faith"] .grid>a p{color:#DDD3F5!important}
 [data-loc="faith"]{background:transparent!important}
-[data-loc="verse"]{background:#D8B45A!important;color:#071A33!important}
-[data-loc="verse"] *{color:#071A33!important}
+[data-loc="verse"]{background:#E0A458!important;color:#160A2E!important}
+[data-loc="verse"] *{color:#160A2E!important}

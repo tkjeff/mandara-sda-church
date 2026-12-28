@@ -22,28 +22,28 @@ L("","Music Ministry","Choir, praise team, special music.","/sermon-choir.jpg","
 L("","Communication","Announcements, media, website, social pages.","/sermon-worship.jpg","department"),
 L("","Community Services","Welfare, Dorcas, disaster response.","/hero.jpg","department"),
 L("","Stewardship","Tithe education, giving, faithfulness.","/event-camp.jpg","department")]};
-function Card({x,main=false}:any){return <article className={"mx-auto w-full max-w-sm overflow-hidden rounded-3xl text-center shadow-sm ring-1 "+(main?"bg-[#071A33] text-white ring-rose-900":"bg-white ring-emerald-50")}>
+function Card({x,main=false}:any){return <article className={"mx-auto w-full max-w-sm overflow-hidden rounded-3xl text-center shadow-sm ring-1 "+(main?"bg-[#160A2E] text-white ring-rose-900":"bg-white ring-emerald-50")}>
 <img src={x.image||"/church.jpg"} alt={x.role} className="h-44 w-full object-cover"/><div className="p-6">
-<p className={"text-xs font-black tracking-[.25em] "+(main?"text-emerald-200":"text-[#2A6CB6]")}>{x.role.toUpperCase()}</p>
-<h3 className="mt-2 text-2xl font-black">{x.name||x.role}</h3><p className={"mt-2 leading-relaxed "+(main?"text-emerald-50":"text-[#1E2A3A]/70")}>{x.desc}</p></div></article>}
+<p className={"text-xs font-black tracking-[.25em] "+(main?"text-emerald-200":"text-[#8B6FE8]")}>{x.role.toUpperCase()}</p>
+<h3 className="mt-2 text-2xl font-black">{x.name||x.role}</h3><p className={"mt-2 leading-relaxed "+(main?"text-emerald-50":"text-[#2A1E3F]/70")}>{x.desc}</p></div></article>}
 const Line=()=><div className="mx-auto h-12 w-1 bg-emerald-200"/>;
 export default function Leadership(){const [v,setV]=useState<any>(def);
 useEffect(()=>{fetch("/api/public").then(r=>r.json()).then(j=>{const c=j.content?.find((x:any)=>x.key==="leadership")?.value;if(c)setV({...def,...c,leaders:c.leaders?.length?c.leaders:def.leaders})}).catch(()=>{})},[]);
 const by=(l:string)=>v.leaders.filter((x:any)=>x.level===l);
-return <main className="bg-[#EEF3FA] text-[#071A33]">
+return <main className="bg-[#F6F1E7] text-[#160A2E]">
 <section className="relative overflow-hidden"><img src={v.heroImage} alt="" className="absolute inset-0 h-full w-full object-cover"/>
-<div className="absolute inset-0 bg-gradient-to-r from-[#071A33]/95 to-[#071A33]/40"/>
+<div className="absolute inset-0 bg-gradient-to-r from-[#160A2E]/95 to-[#160A2E]/40"/>
 <div className="relative mx-auto max-w-[1500px] px-6 py-28 text-white"><p className="font-extrabold tracking-[.35em] text-emerald-200">SERVANT LEADERSHIP</p>
 <h1 className="mt-4 text-6xl font-normal sm:text-7xl">{v.title}</h1><p className="mt-5 max-w-2xl text-xl leading-relaxed text-emerald-50">{v.intro}</p></div></section>
-<section className="mx-auto max-w-[1400px] px-6 py-16"><h2 className="text-center text-5xl font-normal text-[#071A33]">Leadership Hierarchy</h2>
+<section className="mx-auto max-w-[1400px] px-6 py-16"><h2 className="text-center text-5xl font-normal text-[#160A2E]">Leadership Hierarchy</h2>
 <div className="mt-14 grid gap-6">{by("pastor").map((x:any,i:number)=><Card key={i} x={x} main/>)}</div><Line/>
 <div className="grid gap-6 md:grid-cols-3">{by("top").map((x:any,i:number)=><Card key={i} x={x}/>)}</div><Line/>
 <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">{by("officer").map((x:any,i:number)=><Card key={i} x={x}/>)}</div><Line/>
-<h3 className="text-center text-4xl font-normal text-[#071A33]">Department Leaders</h3>
+<h3 className="text-center text-4xl font-normal text-[#160A2E]">Department Leaders</h3>
 <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">{by("department").map((x:any,i:number)=><Card key={i} x={x}/>)}</div>
-<div className="mx-auto mt-16 max-w-3xl rounded-3xl bg-[#071A33] p-9 text-center text-white"><h3 className="text-4xl font-black">Need Pastoral Help?</h3>
+<div className="mx-auto mt-16 max-w-3xl rounded-3xl bg-[#160A2E] p-9 text-center text-white"><h3 className="text-4xl font-black">Need Pastoral Help?</h3>
 <p className="mt-3 text-emerald-50">Request prayer, Bible study, visitation or speak to an elder.</p>
-<div className="mt-6 flex flex-wrap justify-center gap-3"><a href="/prayer" className="rounded-full bg-white px-7 py-3.5 font-black text-[#071A33]">Request Prayer</a>
-<a href="/contact" className="rounded-full bg-[#1D4E89] px-7 py-3.5 font-black text-[#071A33]">Contact Leadership</a>
+<div className="mt-6 flex flex-wrap justify-center gap-3"><a href="/prayer" className="rounded-full bg-white px-7 py-3.5 font-black text-[#160A2E]">Request Prayer</a>
+<a href="/contact" className="rounded-full bg-[#6D4AC8] px-7 py-3.5 font-black text-[#160A2E]">Contact Leadership</a>
 <a href="/visit" className="rounded-full border-2 border-white px-7 py-3.5 font-black">Plan Your Visit</a></div></div>
 </section></main>}

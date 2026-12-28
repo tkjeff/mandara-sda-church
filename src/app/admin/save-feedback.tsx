@@ -35,5 +35,5 @@ export default function SaveFeedback(){
   return ()=>document.removeEventListener("click",click,true);
  },[]);
  if(!msg)return null;
- return <div className={"fixed bottom-6 left-1/2 z-[9999] -translate-x-1/2 rounded-full px-7 py-4 font-black text-white shadow-2xl "+(kind==="err"?"bg-red-600":kind==="wait"?"bg-slate-800":"bg-[#b8912f]")}>{msg}</div>;
+ return <div className={"fixed bottom-6 left-1/2 z-[9999] -translate-x-1/2 rounded-full px-7 py-4 font-black text-white shadow-2xl "+(kind==="err"?"bg-red-600":kind==="wait"?"bg-slate-800":"bg-[#C47F3A]")}>{msg}</div>;
 }

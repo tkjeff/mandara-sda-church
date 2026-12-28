@@ -11,8 +11,8 @@ async function pick(file:File){
  onChange(c.toDataURL("image/jpeg",0.82));URL.revokeObjectURL(url)};
  img.src=url}
 const isVideo=value&&(String(value).startsWith("data:video")||/\.(mp4|webm|mov)(\?|$)/i.test(value));
-return <div className="block"><span className="text-sm font-black text-[#071A33]">{label}</span>
-<label className="mt-1 flex cursor-pointer items-center justify-center rounded-2xl border-2 border-dashed border-emerald-300 bg-white p-5 text-center font-black text-[#071A33] hover:bg-emerald-100">
+return <div className="block"><span className="text-sm font-black text-[#160A2E]">{label}</span>
+<label className="mt-1 flex cursor-pointer items-center justify-center rounded-2xl border-2 border-dashed border-emerald-300 bg-white p-5 text-center font-black text-[#160A2E] hover:bg-emerald-100">
 {video?"Upload Video or Image":"Upload Image from Phone / Laptop"}
 <input type="file" accept={video?"image/*,video/*":"image/*"} className="hidden" onChange={e=>e.target.files?.[0]&&pick(e.target.files[0])}/></label>
 {value&&!isVideo&&<img src={value} alt="" className="mt-3 h-44 w-full rounded-2xl object-cover"/>}

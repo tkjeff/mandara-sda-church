@@ -5,23 +5,23 @@ useEffect(()=>{fetch("/api/public").then(r=>r.json()).then(j=>setS(j.content?.fi
 const cleanColor=(v:any,d:string)=>{const h=String(v||"");const m=h.match(/^#([0-9a-f]{6})$/i);if(!m)return d;const n=parseInt(m[1],16),r=n>>16&255,g=n>>8&255,b=n&255;return(g>r+25&&g>b+25)?d:h};
 const cleanName=(v:any)=>{const t=String(v||"").replace(/\?entity-.*?\?canonical_name=.*?\?/g,"Seventh-day Adventist Church").replace(/[?]/g,"").trim();return t||"Seventh-day Adventist Church"};
 export function HeaderBrand(){const s=useSettings();return <a href="/" className="flex items-center gap-3.5">
-<span className="grid h-14 w-14 shrink-0 place-items-center overflow-hidden rounded-full bg-white shadow-[0_6px_20px_rgba(0,0,0,.4)] ring-2 ring-[#d8b45a]"><img src="/logo.png" alt="Church logo" className="h-full w-full object-contain"/></span>
+<span className="grid h-14 w-14 shrink-0 place-items-center overflow-hidden rounded-full bg-white shadow-[0_6px_20px_rgba(0,0,0,.4)] ring-2 ring-[#E0A458]"><img src="/logo.png" alt="Church logo" className="h-full w-full object-contain"/></span>
 <span className="leading-none"><b style={{color:"#ffffff"}} className="serif block text-[27px] font-semibold tracking-[.03em]">Mandara</b>
-<span className="my-1.5 block h-px w-full bg-gradient-to-r from-[#d8b45a] via-[#e3c37a]/70 to-transparent"/>
-<small style={{color:"#e3c37a"}} className="block text-[9.5px] font-black uppercase tracking-[.24em]">Seventh-day Adventist Church</small></span></a>}
+<span className="my-1.5 block h-px w-full bg-gradient-to-r from-[#E0A458] via-[#F0C48A]/70 to-transparent"/>
+<small style={{color:"#F0C48A"}} className="block text-[9.5px] font-black uppercase tracking-[.24em]">Seventh-day Adventist Church</small></span></a>}
 export function FooterInfo(){const s=useSettings();return <>
 <div><div className="flex items-center gap-3"><img src={"/logo.png"} alt="" style={{width:Number(s.logoSize||56),height:Number(s.logoSize||56)}} className="object-contain"/>
 <b className="text-xl text-white">{cleanName(s.churchName)}</b></div>
 <p className="mt-4 leading-relaxed">{s.footerText||"A global church, a local family, sharing the everlasting gospel."}</p></div>
 <div><b className="text-white">Worship Service Times</b><p className="mt-3 whitespace-pre-line leading-loose">{s.serviceTimes||"Sabbath School: 9:00 AM\nDivine Worship: 11:00 AM\nPrayer Meeting: Wed 6:00 PM"}</p></div>
 <div><b className="text-white">Our Address</b><p className="mt-3 whitespace-pre-line leading-loose">{[s.address||"70 Pringle, Mandara, Harare",s.phone,s.email||"mandarasda@example.com"].filter(Boolean).join("\n")}</p>
-{s.whatsapp&&<a target="_blank" href={"https://wa.me/"+String(s.whatsapp).replace(/\D/g,"")} className="mt-4 inline-block rounded-full bg-[#d8b45a] px-6 py-3 font-black text-[#071A33]">WhatsApp Church</a>}</div></>}
+{s.whatsapp&&<a target="_blank" href={"https://wa.me/"+String(s.whatsapp).replace(/\D/g,"")} className="mt-4 inline-block rounded-full bg-[#E0A458] px-6 py-3 font-black text-[#160A2E]">WhatsApp Church</a>}</div></>}
 
-export function FooterWrap({children}:any){const s=useSettings();return <footer style={{background:cleanColor(s.darkColor,"#071A33")}} className="text-emerald-50">{children}</footer>}
+export function FooterWrap({children}:any){const s=useSettings();return <footer style={{background:cleanColor(s.darkColor,"#160A2E")}} className="text-emerald-50">{children}</footer>}
 
 export function DesignVars(){const s=useSettings();useEffect(()=>{const r=document.documentElement.style;
-r.setProperty("--primary",cleanColor(s.primaryColor,"#d8b45a"));r.setProperty("--dark",cleanColor(s.darkColor,"#071A33"));
-r.setProperty("--accent",cleanColor(s.accentColor,"#d8b45a"));r.setProperty("--light",cleanColor(s.lightColor,"#071A33"));
+r.setProperty("--primary",cleanColor(s.primaryColor,"#E0A458"));r.setProperty("--dark",cleanColor(s.darkColor,"#160A2E"));
+r.setProperty("--accent",cleanColor(s.accentColor,"#E0A458"));r.setProperty("--light",cleanColor(s.lightColor,"#160A2E"));
 r.setProperty("--heading-font",s.headingFont||"Georgia");r.setProperty("--body-font",s.bodyFont||"Arial");
 r.setProperty("--btn-radius",(s.buttonRadius||999)+"px");r.setProperty("--card-radius",(s.cardRadius||24)+"px");r.setProperty("--image-radius",(s.imageRadius||28)+"px");r.setProperty("--input-radius",(s.inputRadius||12)+"px");r.setProperty("--shadow",(s.shadowStrength||14)+"px")},[s]);return null}
 
