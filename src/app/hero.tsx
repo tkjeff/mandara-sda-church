@@ -3,8 +3,8 @@ export default function Hero(){const [cms,setCms]=useState<any>({});
 useEffect(()=>{fetch("/api/public").then(r=>r.json()).then(j=>setCms(j.content?.find((c:any)=>c.key==="home")?.value||{})).catch(()=>{})},[]);
 return <section data-loc="hero" className="relative isolate flex min-h-[100svh] w-full max-w-none flex-col overflow-hidden bg-[#071A33] text-white"><style>{".hero-move{animation:heroMove 16s ease-in-out infinite alternate;will-change:transform}@keyframes heroMove{from{transform:scale(1.02) translate(0,0)}to{transform:scale(1.14) translate(-1.5%,1.5%)}}"}</style>
 <img src={cms.heroImage||"/hero.jpg"} alt="" className="hero-move absolute inset-0 -z-20 h-full w-full object-cover"/>
-<div className="absolute inset-0 -z-10 bg-gradient-to-r from-[#041f13]/85 via-[#0b3d28]/45 to-transparent"/>
-<div className="absolute inset-x-0 bottom-0 -z-10 h-64 bg-gradient-to-t from-[#04170f]/85 to-transparent"/>
+<div className="absolute inset-0 -z-10 bg-gradient-to-r from-[#030B1D]/85 via-[#071A33]/45 to-transparent"/>
+<div className="absolute inset-x-0 bottom-0 -z-10 h-64 bg-gradient-to-t from-[#030B1D]/85 to-transparent"/>
 <div className="mx-auto flex w-full max-w-[1600px] flex-1 flex-col px-6 pt-32 lg:px-14 lg:pt-36">
 <p className="text-[11px] font-bold tracking-[.45em] text-[#e3c37a] sm:text-xs">- SEVENTH-DAY ADVENTIST -</p>
 <h1 style={{color:"#ffffff",WebkitTextFillColor:"#ffffff",textShadow:"0 8px 40px rgba(0,0,0,.65)"}} className="serif text-white mt-5 text-[17vw] italic leading-[.92] drop-shadow-[0_6px_24px_rgba(0,0,0,.35)] sm:text-8xl lg:text-[9.5rem]">Mandara<br/>SDA Church</h1>

@@ -166,3 +166,24 @@ main section:first-child{border-radius:4px!important}
 .text-emerald-200{color:#E3C37A!important}
 p{line-height:1.85}
 ::selection{background:#D8B45A;color:#071A33}
+
+/* ===== MANDARA OBSERVATORY JOURNEY ===== */
+main{background-image:radial-gradient(rgba(255,255,255,.35) 1px,transparent 1px),radial-gradient(rgba(216,180,90,.25) 1px,transparent 1px)!important;background-size:90px 90px,140px 140px;background-position:0 0,40px 60px}
+[data-loc="hero"] h1{font-style:normal!important;text-transform:uppercase}
+[data-loc="hero"] .grid{gap:0!important;border-top:1px solid rgba(216,180,90,.6)}
+[data-loc="hero"] .grid>a{border-radius:0!important;background:rgba(3,11,29,.55)!important;border:0!important;border-left:1px solid rgba(255,255,255,.18)!important}
+[data-loc="welcome"],[data-loc="ministries"],[data-loc="sermonsEvents"],[data-loc="faith"],[data-loc="impact"]{position:relative}
+[data-loc="welcome"]::before,[data-loc="ministries"]::before,[data-loc="sermonsEvents"]::before,[data-loc="faith"]::before{position:absolute;top:10px;right:24px;font-family:Fraunces,Georgia,serif;font-size:110px;line-height:1;color:transparent;-webkit-text-stroke:1px rgba(216,180,90,.35);pointer-events:none}
+[data-loc="welcome"]::before{content:"01"}[data-loc="ministries"]::before{content:"02"}[data-loc="sermonsEvents"]::before{content:"03"}[data-loc="faith"]::before{content:"04"}
+[data-loc="ministries"] .text-center,[data-loc="faith"] .text-center{text-align:left!important}
+[data-loc="ministries"] .text-center>div{margin-left:0!important}
+[data-loc="ministries"] .grid,[data-loc="faith"] .grid{grid-template-columns:1fr!important;gap:0!important;counter-reset:mandara}
+@media(min-width:1024px){[data-loc="ministries"] .grid,[data-loc="faith"] .grid{grid-template-columns:1fr 1fr!important;column-gap:56px!important}}
+[data-loc="ministries"] .grid>a,[data-loc="faith"] .grid>a{display:flex!important;align-items:stretch;border-radius:0!important;background:transparent!important;box-shadow:none!important;border:0!important;border-top:1px solid rgba(216,180,90,.45)!important;color:#fff!important;counter-increment:mandara}
+[data-loc="ministries"] .grid>a::before,[data-loc="faith"] .grid>a::before{content:counter(mandara,decimal-leading-zero);font-family:Fraunces,Georgia,serif;font-style:italic;color:#D8B45A;padding:24px 10px 0 0;font-size:20px}
+[data-loc="ministries"] .grid>a img,[data-loc="faith"] .grid>a img{width:150px!important;height:auto!important;min-height:150px;border-radius:999px 999px 0 0!important;border:0!important;outline:1px solid rgba(216,180,90,.6)!important}
+[data-loc="ministries"] .grid>a b,[data-loc="faith"] .grid>a b{font-family:Fraunces,Georgia,serif;font-size:26px!important;color:#fff!important}
+[data-loc="ministries"] .grid>a p,[data-loc="faith"] .grid>a p{color:#BFDBFE!important}
+[data-loc="faith"]{background:transparent!important}
+[data-loc="verse"]{background:#D8B45A!important;color:#071A33!important}
+[data-loc="verse"] *{color:#071A33!important}
