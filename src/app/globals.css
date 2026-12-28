@@ -187,3 +187,11 @@ main{background-image:radial-gradient(rgba(255,255,255,.35) 1px,transparent 1px)
 [data-loc="faith"]{background:transparent!important}
 [data-loc="verse"]{background:#E0A458!important;color:#160A2E!important}
 [data-loc="verse"] *{color:#160A2E!important}
+
+/* ===== MANDARA READABILITY WHITE ===== */
+main{color:#ffffff!important}
+main .text-\[\#160A2E\],main .text-\[\#2A1E3F\],main .text-slate-600,main .text-slate-700,main .text-gray-600,main .text-gray-700,main .text-emerald-100,main .text-emerald-300{color:#ffffff!important}
+main p,main li,main span{color:inherit}
+main .bg-white .text-\[\#160A2E\],main .bg-white .text-\[\#2A1E3F\],main .bg-white .text-slate-600,main .bg-white .text-slate-700,main .bg-white p,main .bg-white\/92 p,main .bg-white\/88 p,main .bg-white\/95 p{color:#160A2E!important}
+main .bg-white h1,main .bg-white h2,main .bg-white h3,main .bg-white b{color:#160A2E!important}
+footer p,footer li,footer span,footer a{color:#EDE7FA}
